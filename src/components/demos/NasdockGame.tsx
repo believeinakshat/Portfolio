@@ -3,7 +3,7 @@
 export default function NasdockGame() {
   return (
     <div className="nasdock-game">
-      <iframe src="/nasdock/index.html" title="Play Nasdock: guess where a made-up stock goes next" loading="lazy" />
+      <iframe src="/nasdock/index.html?card" title="Play Nasdock: guess where a made-up stock goes next" loading="lazy" />
       <p className="note">Made-up companies and simulated prices, with chances from the real model. Not investment advice.</p>
     </div>
   );
