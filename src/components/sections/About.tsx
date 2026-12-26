@@ -1,4 +1,4 @@
-import photo from '../assets/mypic.jpeg';
+import photo from '../../assets/akshat-sharma.jpeg';
 
 export default function About() {
   return (

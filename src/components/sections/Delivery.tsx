@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import type { KeyboardEvent } from 'react';
 import { ArrowCounterClockwise, ArrowRight } from '@phosphor-icons/react';
-import { stages } from '../data';
+import { stages } from '../../data';
 
 export default function Delivery() {
   const [active, setActive] = useState(0);
