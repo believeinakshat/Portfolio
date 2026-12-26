@@ -42,7 +42,10 @@ export default function Projects() {
             <p className="quip">Up, down, or nowhere much? Go on, guess.</p>
             <p>Estimates how far a US stock could move in the next three trading days, and how likely it is to rise, fall or stay close. A small Keras neural network sets the range. In 49,400 checks on dates it never trained on, 78 in 100 prices ended inside it.</p>
             <p className="tags"><span>Python</span><span>Keras</span><span>pandas</span><span>JavaScript</span></p>
-            <p className="links"><a href="https://github.com/believeinakshat/Nasdock" {...external}>View Nasdock code</a></p>
+            <p className="links">
+              <a href="/nasdock/index.html">Open the full page</a>
+              <a href="https://github.com/believeinakshat/Nasdock" {...external}>View Nasdock code</a>
+            </p>
           </div>
           <NasdockGame />
         </article>
