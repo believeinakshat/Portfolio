@@ -168,21 +168,15 @@ button:disabled { box-shadow: none; opacity: 0.45; cursor: default; background: 
 .projects .tags span { background: var(--red-bg); color: var(--red-ink); }
 .links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 16px; }
 .links a, .list a, .evidence a { display: inline-flex; align-items: center; min-height: 44px; }
-.projects .card:not(.wide) { display: flex; flex-direction: column; }
-.projects .card:not(.wide) .demo { margin-top: auto; }
-.projects .card:not(.wide) > p:last-of-type { margin-bottom: 20px; }
 .demo { background: var(--pressed); border-radius: 22px; padding: clamp(18px, 2vw, 26px); }
 .note { color: var(--muted); font-size: 15px; margin-top: 14px; }
+.airs-game iframe { display: block; width: 100%; height: 600px; border: 0; border-radius: 22px; background: #020a18; }
 .score { font-size: 18px; }
 .score output { font-size: 56px; font-weight: 700; line-height: 1; margin-right: 8px; color: var(--link); font-variant-numeric: tabular-nums; }
 .sliders { margin-top: 14px; }
 .sliders div { display: grid; grid-template-columns: 90px minmax(0, 1fr) 118px; gap: 14px; align-items: center; min-height: 44px; }
 .sliders span { text-align: right; font-size: 16px; font-variant-numeric: tabular-nums; }
 input[type='range'] { width: 100%; height: 32px; margin: 0; accent-color: var(--link); cursor: pointer; }
-.traffic { display: grid; grid-template-columns: repeat(15, minmax(0, 1fr)); gap: 6px; }
-.traffic i { aspect-ratio: 1; border-radius: 30%; background: var(--cell); transition: background 0.2s, transform 0.2s; }
-.traffic.arriving i { background: var(--edge); }
-.traffic.done .attack { background: #ef233c; transform: rotate(45deg) scale(0.72); }
 .result { font-weight: 600; font-size: 18px; margin: 16px 0; }
 .demo label { font-weight: 600; }
 textarea { display: block; width: 100%; margin-top: 8px; padding: 14px 16px; border: 1px solid var(--muted); border-radius: 16px; background: var(--card); color: var(--ink); font: 500 18px/1.5 'Manrope', 'Segoe UI', Arial, sans-serif; resize: vertical; }
@@ -258,6 +252,9 @@ textarea.locked { background: #2b2d42; color: #edf2f4; overflow-wrap: anywhere; 
 }
 @media (max-width: 640px) {
   .blue { border-radius: 28px; }
+  .airs-game { margin-inline: -14px; }
+  .airs-game iframe { height: 610px; }
+  .airs-game .note { margin-inline: 14px; }
   .stages { gap: 6px; }
   .stages button { font-size: 0; min-height: 44px; }
   .stages [aria-selected='true'] { font-size: 17px; overflow: visible; white-space: nowrap; }
@@ -265,7 +262,6 @@ textarea.locked { background: #2b2d42; color: #edf2f4; overflow-wrap: anywhere; 
   .stage { flex-direction: column; align-items: stretch; min-height: 270px; justify-content: space-between; }
   .sliders div { grid-template-columns: 1fr auto; gap: 0 12px; padding-block: 6px; }
   .sliders input { grid-row: 2; grid-column: 1 / -1; }
-  .traffic { grid-template-columns: repeat(12, minmax(0, 1fr)); }
   .list li, .about { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) {
