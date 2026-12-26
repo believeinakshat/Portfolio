@@ -202,19 +202,21 @@ textarea.locked { background: #2b2d42; color: #edf2f4; overflow-wrap: anywhere; 
 .place { display: flex; align-items: center; gap: 8px; }
 .tile { flex: none; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; }
 .paper-tile { width: 60px; height: 60px; border-radius: 20px; background: var(--red-bg); color: var(--red-ink); }
-.cert-tile { background: var(--slate-bg); color: var(--slate-ink); }
-/* Certificates move in a loop. The track holds two runs and slides by exactly one of them. */
+/* Certificates move in a loop from one edge of the screen to the other. The track holds two runs and slides by exactly one. */
+#credentials { min-width: 0; }
 .certs-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 40px; }
 .certs-pause { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--card); color: var(--ink); box-shadow: var(--up); font: inherit; font-weight: 600; cursor: pointer; }
 .certs-pause:active { box-shadow: var(--in); }
-.marquee { overflow: hidden; margin-top: 4px; border-radius: 24px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent); }
-.marquee-track { display: flex; width: max-content; animation: marquee 56s linear infinite; }
-.marquee:hover .marquee-track, .marquee:focus-visible .marquee-track, .marquee.paused .marquee-track { animation-play-state: paused; }
-.cert-run { display: flex; gap: 22px; margin: 0; padding: 18px 22px 26px 0; list-style: none; }
-.cert { display: flex; flex-direction: column; gap: 8px; width: 290px; padding: 22px; border-radius: 24px; background: var(--card); box-shadow: var(--up); }
-.cert strong { line-height: 1.35; }
-.cert .muted { margin-top: auto; }
-@keyframes marquee { to { transform: translateX(-50%); } }
+.marquee { overflow: hidden; margin-top: 4px; }
+.marquee-track { display: flex; width: max-content; animation: marquee 66s linear infinite; }
+.marquee:hover .marquee-track, .marquee:focus-visible .marquee-track, .marquee.paused .marquee-track, .marquee:hover .cert, .marquee:focus-visible .cert, .marquee.paused .cert { animation-play-state: paused; }
+.cert-run { display: flex; gap: 24px; margin: 0; padding: 24px 24px 32px 0; list-style: none; }
+.cert { display: block; width: auto; height: 160px; max-width: none; border-radius: 10px; cursor: zoom-in; box-shadow: var(--up); animation: cert-float 6s ease-in-out infinite alternate; }
+.cert-run li:nth-child(even) .cert { animation-delay: -6s; }
+@keyframes cert-float { from { transform: translateY(-7px); } to { transform: translateY(7px); } }
+@keyframes marquee { to { transform: translateX(-33.3333%); } }
+.cert-preview { position: fixed; z-index: 15; border-radius: 14px; border: 1px solid var(--edge); background: var(--card); box-shadow: 0 14px 36px #0b0c1a4d; pointer-events: none; animation: cert-preview 0.18s ease-out; }
+@keyframes cert-preview { from { opacity: 0; transform: scale(0.97); } }
 
 .about { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 32px 64px; align-items: center; }
 .about img { width: 100%; border-radius: 36px; border: 6px solid var(--card); box-shadow: var(--up); }
