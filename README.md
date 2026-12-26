@@ -1,3 +1,5 @@
+<img src="public/favicon.svg" alt="Believe in Akshat" width="96">
+
 # Akshat Sharma: portfolio
 
 Source for [believeinakshat.vercel.app](https://believeinakshat.vercel.app), an interactive single-page portfolio built with React 18, TypeScript, Vite and Three.js.
@@ -5,7 +7,8 @@ Source for [believeinakshat.vercel.app](https://believeinakshat.vercel.app), an 
 ## Highlights
 
 - **Shader-rendered star and black hole** in the opening section, written in GLSL and drawn with Three.js. It is loaded separately, so the text appears first.
-- **Playable projects:** the AIRS threat game, a Nebula scoring demo and AES encryption that runs in the browser.
+- **Playable projects:** the AIRS threat game, a Nasdock guessing game, a Nebula scoring demo and AES encryption that runs in the browser.
+- **Certificates** as a moving strip of pictures. Point at one, or tap it, for a closer look.
 - **Light and dark themes**, keyboard access, and reduced motion for visitors who ask for it.
 
 ## Run it
@@ -32,13 +35,14 @@ Vercel publishes every change to `main`.
 | `src/components/portal/` | The star and black hole, with their shaders |
 | `src/components/layout/` | Header and logo |
 | `src/hooks/` | Theme and active section |
+| `src/assets/` | Photo and certificate pictures |
 | `src/index.css` | All styles and theme colours |
 | `public/airs/` | A generated copy of the AIRS dashboard. Do not edit it here. |
 | `public/nasdock/` | A generated copy of the Nasdock page, with invented companies. Do not edit it here. |
 
-## Updating the AIRS copy
+## Updating the AIRS page
 
-The original lives in the [AIRS repository](https://github.com/believeinakshat/AIRS). Change it there, then run this from the AIRS folder:
+Change it in the [AIRS repository](https://github.com/believeinakshat/AIRS), then run this from its folder:
 
 ```
 python -m airs.export ../Portfolio/public/airs
@@ -48,7 +52,7 @@ It replays saved results from the [UNSW-NB15 dataset](https://research.unsw.edu.
 
 ## Updating the Nasdock page
 
-Change it in the Nasdock project, then run this from its folder:
+Change it in the [Nasdock repository](https://github.com/believeinakshat/Nasdock), then run this from its folder:
 
 ```
 python -m nasdock.sample ../Portfolio/public/nasdock
