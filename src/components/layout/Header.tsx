@@ -1,6 +1,6 @@
 import { EnvelopeSimple, Flask, House, Medal, MoonStars, Path, SuitcaseRolling, Sun, Toolbox } from '@phosphor-icons/react';
-import { useActiveSection } from '../hooks/useActiveSection';
-import { useTheme } from '../hooks/useTheme';
+import { useActiveSection } from '../../hooks/useActiveSection';
+import { useTheme } from '../../hooks/useTheme';
 import { HandleLogo } from './Logo';
 
 /** `wide` items are left out of the phone menu, which has room for five. */

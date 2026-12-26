@@ -131,12 +131,12 @@ html { overflow-x: clip; scroll-padding-top: 90px; } /* the shake must not add a
 @media (min-width: 1001px) { .stadium { grid-template-columns: minmax(0, 1fr) 56%; } .stadium .globe-spot { height: 400px; } }
 @media (max-width: 760px) { #g-clues:has(.compare > b) + .key { display: none; } }
 
-/* Only on the portfolio copy */
+/* Only on an exported copy: the link back and the dataset credit */
 .home { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; margin: 0 0 16px; font-size: 15px; }
 .home .credit { color: inherit; font-weight: 400; }
 .home > a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; font-weight: 600; text-underline-offset: 4px; }
 
-/* The game on its own, inside the AIRS card (index.html?card) */
+/* The game on its own, for a small frame on another page (index.html?card) */
 html:not(.in-card) .how { display: none; }
 .in-card body { height: 100vh; padding: 0; overflow: hidden; }
 .in-card :is(.home, header, #game, #dock, .scene .caption, #g-tour, #g-clues, .key, .band > i) { display: none !important; }

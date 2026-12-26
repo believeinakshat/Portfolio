@@ -1,13 +1,13 @@
 import { useCallback, useEffect, useState } from 'react';
-import About from './components/About';
-import Contact from './components/Contact';
-import Credentials from './components/Credentials';
-import Delivery from './components/Delivery';
-import Header from './components/Header';
-import Hero from './components/Hero';
-import Journey from './components/Journey';
-import Projects from './components/Projects';
-import Skills from './components/Skills';
+import About from './components/sections/About';
+import Contact from './components/sections/Contact';
+import Credentials from './components/sections/Credentials';
+import Delivery from './components/sections/Delivery';
+import Header from './components/layout/Header';
+import Hero from './components/sections/Hero';
+import Journey from './components/sections/Journey';
+import Projects from './components/sections/Projects';
+import Skills from './components/sections/Skills';
 
 export default function App() {
   const [job, setJob] = useState('bookmag');

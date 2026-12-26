@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { CheckCircle, CopySimple, GithubLogo, LinkedinLogo, MapPin } from '@phosphor-icons/react';
-import { person } from '../data';
-import { HandleLogo } from './Logo';
+import { person } from '../../data';
+import { HandleLogo } from '../layout/Logo';
 
 export default function Contact() {
   const [status, setStatus] = useState('');

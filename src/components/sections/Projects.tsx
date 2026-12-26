@@ -1,7 +1,7 @@
-import { moreProjects, paperUrl } from '../data';
-import AirsGame from './AirsGame';
-import CipherDemo from './CipherDemo';
-import ScoreDemo from './ScoreDemo';
+import { moreProjects, paperUrl } from '../../data';
+import AirsGame from '../demos/AirsGame';
+import CipherDemo from '../demos/CipherDemo';
+import ScoreDemo from '../demos/ScoreDemo';
 
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 
