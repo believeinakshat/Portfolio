@@ -134,7 +134,6 @@ export const scoreWeights = [
 ];
 
 export const moreProjects = [
-  { name: 'Nasdock', text: 'Neural network application for stock trend prediction, combining historical data with live updates. Academic project, not investment advice.', tags: 'Python, machine learning, yfinance', href: 'https://github.com/believeinakshat/Nasdock' },
   { name: 'HealthWise', text: 'Health information web application with a responsive interface.', tags: 'Next.js, TypeScript, Tailwind CSS', href: 'https://github.com/believeinakshat/healthWise' },
   { name: 'Video Game Sales Analysis', text: 'Exploratory analysis of sales by trend, region and genre. Developed in a team of three.', tags: 'Python, NumPy, Pandas, Matplotlib' },
 ];
