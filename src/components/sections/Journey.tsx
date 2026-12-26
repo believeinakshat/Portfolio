@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { AirplaneTilt, ArrowLeft, ArrowRight } from '@phosphor-icons/react';
-import { experiences } from '../data';
+import { experiences } from '../../data';
 
 /** Oldest first, so the journey reads left to right. */
 const stops = [...experiences].reverse();

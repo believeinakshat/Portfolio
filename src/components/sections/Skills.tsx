@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { experiences, places, skills } from '../data';
+import { experiences, places, skills } from '../../data';
 
 const groups = Array.from(new Set(skills.map((skill) => skill.group)));
 

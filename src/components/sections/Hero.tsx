@@ -1,9 +1,9 @@
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowRight, CaretDoubleDown, Pause, Play } from '@phosphor-icons/react';
-import { person, visitors } from '../data';
+import { person, visitors } from '../../data';
 
 // Loaded after the text. If it cannot load, the hero falls back to a plain page.
-const Portal = lazy(() => import('./Portal'));
+const Portal = lazy(() => import('../portal/Portal'));
 
 const TRIP_MS = 3200;
 const calm = '(prefers-reduced-motion: reduce)';
