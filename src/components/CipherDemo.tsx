@@ -7,7 +7,7 @@ export default function CipherDemo() {
   const [text, setText] = useState('Hello from Dubai');
   const [locked, setLocked] = useState<string | null>(null);
   const [error, setError] = useState('');
-  const secret = useRef<{ key: CryptoKey; iv: Uint8Array; data: ArrayBuffer } | null>(null);
+  const secret = useRef<{ key: CryptoKey; iv: Uint8Array<ArrayBuffer>; data: ArrayBuffer } | null>(null);
 
   const lock = async () => {
     if (!text.trim()) {
