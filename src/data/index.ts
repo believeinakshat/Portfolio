@@ -1,4 +1,17 @@
 import type { Experience, Skill } from '../types';
+import exploreGenai from '../assets/certificates/explore-genai-vertex.webp';
+import genaiApps from '../assets/certificates/genai-apps-streamlit.webp';
+import ictPaper from '../assets/certificates/ict4sd-paper.webp';
+import ictPresentation from '../assets/certificates/ict4sd-presentation.webp';
+import ictTitleCard from '../assets/certificates/ict4sd-title-card.webp';
+import industryIot from '../assets/certificates/industry-iot.webp';
+import nayiRahein from '../assets/certificates/nayi-rahein.webp';
+import outskill from '../assets/certificates/outskill-genai.webp';
+import promptDesign from '../assets/certificates/prompt-design-vertex.webp';
+import realWorldAi from '../assets/certificates/real-world-ai-imagen.webp';
+import richDocuments from '../assets/certificates/rich-documents-rag.webp';
+import techgyanJava from '../assets/certificates/techgyan-java.webp';
+import techgyanPython from '../assets/certificates/techgyan-python.webp';
 
 export const person = {
   handle: 'believeinakshat',
@@ -167,12 +180,19 @@ export const skills: Skill[] = [
   { name: 'Vertex AI', group: A, where: ['credentials'] },
 ];
 
+/** Certificates shown in the moving strip, in this order. `text` is read out by screen readers. */
 export const certifications = [
-  { name: '60-hour internship programme', issuer: 'Nayi Rahein', date: 'Oct 2024 to Jun 2025' },
-  { name: 'Explore Generative AI with the Vertex AI Gemini API', issuer: 'Google Cloud', date: 'Jun 2025' },
-  { name: 'Develop GenAI Apps with Gemini and Streamlit', issuer: 'Google Cloud', date: 'May 2025' },
-  { name: 'Introduction to Industry 4.0 and Industrial Internet of Things', issuer: 'IIT Kharagpur (NPTEL)', date: 'May 2025' },
-  { name: 'Inspect Rich Documents with Gemini Multimodality and Multimodal RAG', issuer: 'Google Cloud', date: 'Apr 2025' },
-  { name: 'Build Real World AI Applications with Gemini and Imagen', issuer: 'Google Cloud', date: 'Apr 2025' },
-  { name: 'Prompt Design in Vertex AI', issuer: 'Google Cloud', date: 'Apr 2025' },
+  { image: ictPaper, text: 'Paper certificate for Automated Incident Response System for Cybersecurity Threat Mitigation, ICT4SD, Jul 2025' },
+  { image: ictTitleCard, text: 'Conference title card for Automated Incident Response System for Cybersecurity Threat Mitigation, ICT4SD, Jul 2025' },
+  { image: ictPresentation, text: 'Presentation certificate for Automated Incident Response System for Cybersecurity Threat Mitigation, ICT4SD, Jul 2025' },
+  { image: exploreGenai, text: 'Explore Generative AI with the Vertex AI Gemini API, Google Cloud, Jun 2025' },
+  { image: industryIot, text: 'Introduction to Industry 4.0 and Industrial Internet of Things, IIT Kharagpur (NPTEL), May 2025' },
+  { image: genaiApps, text: 'Develop GenAI Apps with Gemini and Streamlit, Google Cloud, May 2025' },
+  { image: outskill, text: 'Generative AI Mastermind, Outskill' },
+  { image: richDocuments, text: 'Inspect Rich Documents with Gemini Multimodality and Multimodal RAG, Google Cloud, Apr 2025' },
+  { image: techgyanPython, text: 'Python Programming, TechGyan, Mar 2025' },
+  { image: realWorldAi, text: 'Build Real World AI Applications with Gemini and Imagen, Google Cloud, Apr 2025' },
+  { image: nayiRahein, text: '60-hour internship programme, Nayi Rahein, Oct 2024 to Jun 2025' },
+  { image: promptDesign, text: 'Prompt Design in Vertex AI, Google Cloud, Apr 2025' },
+  { image: techgyanJava, text: 'Java Programming, TechGyan, Mar 2025' },
 ];
