@@ -34,6 +34,7 @@ Vercel publishes every change to `main`.
 | `src/hooks/` | Theme and active section |
 | `src/index.css` | All styles and theme colours |
 | `public/airs/` | A generated copy of the AIRS dashboard. Do not edit it here. |
+| `public/nasdock/` | A generated copy of the Nasdock game, with invented companies. Do not edit it here. |
 
 ## Updating the AIRS copy
 
@@ -44,3 +45,13 @@ python -m airs.export ../Portfolio/public/airs
 ```
 
 It replays saved results from the [UNSW-NB15 dataset](https://research.unsw.edu.au/projects/unsw-nb15-dataset) by Nour Moustafa and Jill Slay.
+
+## Updating the Nasdock game
+
+Change it in the Nasdock project, then run this from its folder:
+
+```
+python -m nasdock.sample ../Portfolio/public/nasdock
+```
+
+The companies are invented and their prices are simulated, so no market data is published here.
