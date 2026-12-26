@@ -1,47 +1,19 @@
 export interface Experience {
-  id: number;
-  company: string;
+  id: string;
+  /** Name shown on the journey. */
+  short: string;
+  /** Start year shown on the journey. */
+  year: string;
   position: string;
+  company: string;
   duration: string;
   description: string[];
   technologies: string[];
-}
-
-export interface Project {
-  id: number;
-  title: string;
-  description: string[];
-  technologies: string[];
-  image: string;
-  link?: string;
-  github?: string;
 }
 
 export interface Skill {
-  id: number;
   name: string;
-  icon: string;
-  category: 'AI/ML' | 'Programming'  | 'Cloud' | 'Tools';
-  level: number; // 1-5
-}
-
-export interface EducationItem {
-  id: number;
-  degree: string;
-  institution: string;
-  duration: string;
-  description: string;
-}
-
-export interface NavLink {
-  id: string;
-  title: string;
-  path: string;
-}
-
-export type Theme = 'light' | 'dark';
-
-export interface ThemeContextType {
-  theme: Theme;
-  toggleTheme: () => void;
+  group: string;
+  /** Ids from experiences or places. */
+  where: string[];
 }

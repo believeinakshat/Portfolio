@@ -1,242 +1,178 @@
-import { Experience, Project, Skill, EducationItem, NavLink } from '../types';
-import {
-  BrainCircuit, Code2, Database, Wrench,
-  GitBranch, TerminalSquare, Eye, MessageSquare
-} from 'lucide-react';
+import type { Experience, Skill } from '../types';
 
-export const navLinks: NavLink[] = [
-  { id: 'home', title: 'Home', path: '#home' },
-  { id: 'about', title: 'About', path: '#about' },
-  { id: 'skills', title: 'Skills', path: '#skills' },
-  { id: 'experience', title: 'Experience', path: '#experience' },
-  { id: 'projects', title: 'Projects', path: '#projects' },
-  { id: 'contact', title: 'Contact', path: '#contact' },
-];
+export const person = {
+  handle: 'believeinakshat',
+  name: 'Akshat Sharma',
+  email: 'sharmakshat99@gmail.com',
+  location: 'Dubai, United Arab Emirates',
+  github: 'https://github.com/believeinakshat',
+  linkedin: 'https://linkedin.com/in/believeinakshatsharma',
+};
+
+export const paperUrl = 'https://doi.org/10.1007/978-3-032-06694-7_50';
 
 export const experiences: Experience[] = [
   {
-    id: 1,
-    position: 'AI/ML Engineer',
+    id: 'bookmag',
+    short: 'BookMAG',
+    year: 'Now',
+    position: 'Technical Project Manager',
+    company: 'BookMAG',
+    duration: 'Jul 2026 - Present',
+    description: [
+      'Lead delivery of an AI-powered travel platform for travellers and travel agencies, managing a team of 8.',
+      'Conducted market research, designed the system architecture and database, selected the tech stack and authored the technical requirements documents (TRDs).',
+      'Recruited the team from scratch; translate requirements into designs, review web and mobile UX, and contribute to feature prioritisation.',
+    ],
+    technologies: ['Software Architecture', 'Database Design', 'SaaS Development', 'Product Management', 'Team Management'],
+  },
+  {
+    id: 'dmag',
+    short: 'DMAG',
+    year: '2026',
+    position: 'AI & IT Operations Specialist',
+    company: 'DMAG International Properties LLC',
+    duration: 'Feb 2026 - Present',
+    description: [
+      'Operate and monitor AI tools, integrate them with the CRM and other business systems, and automate repetitive workflows.',
+      'Manage access control, security and backups.',
+    ],
+    technologies: ['AI Tools', 'CRM Integration', 'Automation', 'IT Operations'],
+  },
+  {
+    id: 'rainbow',
+    short: 'Rainbow',
+    year: '2025',
+    position: 'Property Consultant',
+    company: 'Rainbow Properties LLC Dubai',
+    duration: 'Nov 2025 - Feb 2026',
+    description: ['Handled client outreach, follow-ups and property sales in the Dubai real estate market.'],
+    technologies: ['Sales', 'Client Communication'],
+  },
+  {
+    id: 'iconma',
+    short: 'ICONMA',
+    year: '2025',
+    position: 'IT Recruiter',
+    company: 'ICONMA',
+    duration: 'Jul 2025 - Sep 2025',
+    description: ['Specialised in IT recruitment for Google, Apple and Salesforce, covering sourcing, screening and interview coordination.'],
+    technologies: ['Recruiting'],
+  },
+  {
+    id: 'wonderland',
+    short: 'WonderLand',
+    year: '2024',
+    position: 'Data Analyst (AI)',
     company: 'WonderLand',
-    duration: 'Aug 2024 - Jul 2025',
-    description: [
-      'Developed dashboards and automated reporting tools for data analysis',
-    ],
-    technologies: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Scikit-learn'],
+    duration: 'Nov 2024 - Apr 2025',
+    description: ['Developed dashboards and automated manual reporting, reducing the time the team spent collecting data.'],
+    technologies: ['Python', 'Artificial Intelligence', 'Data Analysis'],
   },
   {
-    id: 2,
+    id: 'techgyan',
+    short: 'TechGyan',
+    year: '2024',
     position: 'Python Intern',
-    company: 'Techgyan Technologies',
-    duration: 'May 2024 - July 2024',
-    description: [
-      'Enhanced analytical capabilities by developing to data-driven projects',
-    ],
-    technologies: ['Python', 'Pandas', 'NumPy', 'Jupyter'],
+    company: 'TechGyan',
+    duration: 'May 2024 - Jul 2024',
+    description: ['Developed data projects in Python in a fully remote environment.'],
+    technologies: ['Python'],
   },
   {
-    id: 3,
+    id: 'cosmic',
+    short: 'COSMIC365.AI',
+    year: '2023',
     position: 'Data Science Intern',
-    company: 'Cosmic AI',
+    company: 'COSMIC365.AI',
     duration: 'Nov 2023 - Apr 2024',
-    description: [
-      'Leveraged Python to analyze web traffic data and behavioral patterns, driving optimization strategies through A/B testing that boosted user retention and engagement.',
-    ],
-    technologies: ['Python', 'Pandas', 'Numpy', 'Mathematics', 'Scikit-learn', 'Jupyter'],
+    description: ['Analysed website user behaviour in Python and ran A/B tests to improve user retention.'],
+    technologies: ['Python', 'Data Analysis', 'A/B Testing'],
+  },
+  {
+    id: 'uproi',
+    short: 'Uproi',
+    year: '2022',
+    position: 'Search Engine Optimization Analyst (Intern)',
+    company: 'Uproi - Digital Marketing Agency',
+    duration: 'May 2022 - Jul 2022',
+    description: ['Executed off-page SEO that contributed to a 15% increase in visibility and engagement.'],
+    technologies: ['SEO', 'WordPress'],
   },
 ];
 
-export const projects: Project[] = [
-  {
-    id: 1,
-    title: 'Automated Incident Response System(AIRS)',
-    description: [
-      'Built a cybersecurity threat detection engine using Random Forest.',
-      'Integrated dashboards and real-time mitigation tools.'],
-    technologies: ['Python', 'TensorFlow', 'NumPy', 'Optuna', 'Smote', 'Jupyter', 'Scikit-learn'],
-    image: 'https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
-    github: 'https://github.com/believeinakshat/AIRS',
-  },
-  {
-    id: 2,
-    title: 'NasDock-Stock Prediction System',
-    description: [
-      'Designed LSTM-based model to forecast stock market trends using real-time data.',
-      'Built user interface with Tkinter and visualizations using Dash.'],
-    technologies: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Tkinter'],
-    image: 'https://images.pexels.com/photos/1181298/pexels-photo-1181298.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
-    github: 'https://github.com/believeinakshat/Nasdock',
-  },
-  {
-    id: 3,
-    title: 'HealthWise',
-    description: [
-      'Built a GUI-based disease prediction tool using Decision Trees and Random Forest.',
-      'Delivered real-time health insights based on user-selected symptoms.'
-    ],
-    technologies: ['Python', 'Pandas', 'NumPy', 'TensorFlow', 'React'],
-    image: 'https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
-    github: 'https://github.com/believeinakshat/healthWise',
-  },
-  {
-    id: 4,
-    title: 'AxCrypt-Secure File Encryption Tool',
-    description: [
-      'Implemented AES encryption in a Python GUI-based application for secure file storage.',
-      'Focused on ease of use and strong cryptographic handling.'],
-    technologies: ['Python', 'Scikit-learn', 'Plotly', 'Streamlit', 'Pandas'],
-    image: 'https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1',
-    github: 'https://github.com/believeinakshat',
-  },
+/** Where a skill was used outside a job. */
+export const places: Record<string, { name: string; note: string; href: string; action: string }> = {
+  airs: { name: 'Automated Incident Response System', note: 'Project and published research', href: '#project-airs', action: 'See the project' },
+  nebula: { name: 'Nebula', note: 'Sales analytics dashboard', href: '#project-nebula', action: 'See the project' },
+  healthwise: { name: 'HealthWise', note: 'Health information web application', href: '#more-projects', action: 'See the project' },
+  credentials: { name: 'Google Cloud skill badges', note: 'Earned in 2025', href: '#credentials', action: 'See certifications' },
+};
+
+export const visitors = [
+  { id: 'hiring', choice: "I'm hiring", next: 'Every role, with dates and details. No buzzword bingo.', action: 'See experience', href: '#journey' },
+  { id: 'lead', choice: 'I need a project led', next: 'See how BookMAG goes from research to delivery, one sensible step at a time.', action: 'See BookMAG', href: '#bookmag' },
+  { id: 'developer', choice: "I'm a developer", next: 'Press the buttons first. Judge the code second.', action: 'Try projects', href: '#projects' },
 ];
 
+export const stages = [
+  { name: 'Research', text: 'Studied how existing travel platforms work, what they are missing, and where the business opportunity lies.', output: 'Market research' },
+  { name: 'Architecture', text: 'Designed the system architecture and database from scratch, selected the tech stack and tools, and defined how the platform should perform.', output: 'Architecture and database design' },
+  { name: 'Requirements', text: 'Documented the plan as workflows and technical requirements that the team builds from.', output: 'Workflows and TRDs' },
+  { name: 'Team', text: 'Built the team from scratch, applying earlier experience in IT recruitment.', output: 'A team of 8' },
+  { name: 'Delivery', text: 'Turn requirements into designs, review the web and mobile experience, and help decide what gets built first.', output: 'In progress' },
+];
+
+/** Scoring weights used by Nebula (lib/scoring.ts). */
+export const scoreWeights = [
+  { id: 'calls', name: 'Calls', weight: 3, start: 18, max: 60 },
+  { id: 'leads', name: 'Leads', weight: 1, start: 12, max: 40 },
+  { id: 'prospects', name: 'Prospects', weight: 3, start: 6, max: 30 },
+  { id: 'rsvp', name: 'RSVPs', weight: 10, start: 3, max: 15 },
+  { id: 'meetings', name: 'Meetings', weight: 15, start: 2, max: 10 },
+  { id: 'sales', name: 'Sales', weight: 20, start: 1, max: 10 },
+];
+
+export const moreProjects = [
+  { name: 'Nasdock', text: 'Neural network application for stock trend prediction, combining historical data with live updates. Academic project, not investment advice.', tags: 'Python, machine learning, yfinance', href: 'https://github.com/believeinakshat/Nasdock' },
+  { name: 'HealthWise', text: 'Health information web application with a responsive interface.', tags: 'Next.js, TypeScript, Tailwind CSS', href: 'https://github.com/believeinakshat/healthWise' },
+  { name: 'Video Game Sales Analysis', text: 'Exploratory analysis of sales by trend, region and genre. Developed in a team of three.', tags: 'Python, NumPy, Pandas, Matplotlib' },
+];
+
+const P = 'Product and leadership';
+const D = 'Architecture and development';
+const A = 'AI and data';
 export const skills: Skill[] = [
-  {
-    id: 1,
-    name: 'Machine Learning Libraries',
-    icon: 'BrainCircuit',
-    category: 'AI/ML',
-    level: 5,
-  },
-  {
-    id: 2,
-    name: 'Deep Learning',
-    icon: 'BrainCircuit',
-    category: 'AI/ML',
-    level: 5,
-  },
-  {
-    id: 3,
-    name: 'Computer Vision',
-    icon: 'Eye',
-    category: 'AI/ML',
-    level: 4,
-  },
-  {
-    id: 4,
-    name: 'Natural Language Processing',
-    icon: 'MessageSquare',
-    category: 'AI/ML',
-    level: 4,
-  },
-  {
-    id: 5,
-    name: 'Neural Networks',
-    icon: 'BrainCircuit',
-    category: 'AI/ML',
-    level: 5,
-  },
-  {
-    id: 6,
-    name: 'Python',
-    icon: 'Code2',
-    category: 'Programming',
-    level: 5,
-  },
-  {
-    id: 7,
-    name: 'TensorFlow/PyTorch',
-    icon: 'BrainCircuit',
-    category: 'AI/ML',
-    level: 5,
-  },
-  {
-    id: 8,
-    name: 'JavaScript/TypeScript',
-    icon: 'Code2',
-    category: 'Programming',
-    level: 4,
-  },
-  {
-    id: 10,
-    name: 'SQL',
-    icon: 'Database',
-    category: 'Tools',
-    level: 4,
-  },
-  {
-    id: 11,
-    name: 'Git',
-    icon: 'GitBranch',
-    category: 'Tools',
-    level: 5,
-  },
-  {
-    id: 12,
-    name: 'Jupyter Notebooks',
-    icon: 'TerminalSquare',
-    category: 'Tools',
-    level: 5,
-  },
-  {
-    id: 13,
-    name: 'Data Visualization tools',
-    icon: 'Database',
-    category: 'Tools',
-    level: 4,
-  },
-  {
-    id: 14,
-    name: 'VSCode',
-    icon: 'Code2',
-    category: 'Tools',
-    level: 4,
-  },
+  { name: 'IT Project Management', group: P, where: ['bookmag'] },
+  { name: 'Product Management', group: P, where: ['bookmag'] },
+  { name: 'Product Strategy', group: P, where: ['bookmag'] },
+  { name: 'Technical Leadership', group: P, where: ['bookmag'] },
+  { name: 'Team Management', group: P, where: ['bookmag'] },
+  { name: 'Market Research', group: P, where: ['bookmag'] },
+  { name: 'Recruiting', group: P, where: ['iconma', 'bookmag'] },
+  { name: 'Software Architecture', group: D, where: ['bookmag'] },
+  { name: 'Database Design', group: D, where: ['bookmag'] },
+  { name: 'SaaS Development', group: D, where: ['bookmag'] },
+  { name: 'Next.js', group: D, where: ['healthwise', 'nebula'] },
+  { name: 'TypeScript', group: D, where: ['healthwise', 'nebula'] },
+  { name: 'Tailwind CSS', group: D, where: ['healthwise', 'nebula'] },
+  { name: 'Git and GitHub', group: D, where: ['healthwise'] },
+  { name: 'User Interface Design', group: D, where: ['healthwise'] },
+  { name: 'Python', group: A, where: ['cosmic', 'techgyan', 'wonderland', 'airs'] },
+  { name: 'Machine Learning', group: A, where: ['airs'] },
+  { name: 'Data Analysis', group: A, where: ['cosmic', 'wonderland'] },
+  { name: 'Automation', group: A, where: ['airs', 'dmag'] },
+  { name: 'Cybersecurity', group: A, where: ['airs'] },
+  { name: 'Generative AI', group: A, where: ['credentials'] },
+  { name: 'Gemini', group: A, where: ['credentials'] },
+  { name: 'Vertex AI', group: A, where: ['credentials'] },
 ];
 
-export const education: EducationItem[] = [
-  {
-    id: 1,
-    degree: 'MCA, AI/ML',
-    institution: 'Amity University',
-    duration: '2023 - 2025',
-    description: 'Focused on advanced machine learning algorithms, deep learning, and artificial intelligence applications.'
-  },
-  {
-    id: 2,
-    degree: 'B.Sc. in Information Technology',
-    institution: 'Amity University',
-    duration: '2020 - 2023',
-    description: 'Graduated with honors. Specialized in data structures, algorithms, Linux and mathematical foundations of computer science.'
-  }
+export const certifications = [
+  { name: 'Explore Generative AI with the Vertex AI Gemini API', issuer: 'Google Cloud', date: 'Jun 2025' },
+  { name: 'Develop GenAI Apps with Gemini and Streamlit', issuer: 'Google Cloud', date: 'May 2025' },
+  { name: 'Introduction to Industry 4.0 and Industrial Internet of Things', issuer: 'IIT Kharagpur (NPTEL)', date: 'May 2025' },
+  { name: 'Inspect Rich Documents with Gemini Multimodality and Multimodal RAG', issuer: 'Google Cloud', date: 'Apr 2025' },
+  { name: 'Build Real World AI Applications with Gemini and Imagen', issuer: 'Google Cloud', date: 'Apr 2025' },
+  { name: 'Prompt Design in Vertex AI', issuer: 'Google Cloud', date: 'Apr 2025' },
 ];
-
-export const personalInfo = {
-  name: 'Akshat Sharma',
-  title: 'AI/ML Engineer & Researcher',
-  email: 'sharmakshat99@gmail.com',
-  location: 'Al Barsha , UAE',
-  shortBio: 'Passionate AI/ML Engineer specializing in machine learning, computer vision, and advanced neural network architectures.',
-  longBio: `I'm an AI/ML Engineer with over 2 years of Hands on experience in developing and implementing cutting-edge machine learning solutions. My expertise spans advanced machine learning algorithms, computer vision applications, and natural language processing.
-
-I'm passionate about pushing the boundaries of artificial intelligence and exploring innovative approaches to solve complex real-world problems. My work focuses on creating practical AI solutions that bridge theoretical research with industry applications.
-
-Currently researching advanced machine learning techniques and developing next-generation AI systems for various domains including computer vision, NLP, and predictive analytics.`,
-  socialLinks: {
-    github: 'https://github.com/believeinakshat',
-    linkedin: 'https://linkedin.com/in/believeinakshatsharma',
-  }
-};
-
-export const getIconComponent = (iconName: string) => {
-  switch (iconName) {
-    case 'BrainCircuit':
-      return BrainCircuit;
-    case 'Code2':
-      return Code2;
-    case 'Database':
-      return Database;
-    case 'Wrench':
-      return Wrench;
-    case 'GitBranch':
-      return GitBranch;
-    case 'TerminalSquare':
-      return TerminalSquare;
-    case 'Eye':
-      return Eye;
-    case 'MessageSquare':
-      return MessageSquare;
-    default:
-      return BrainCircuit;
-  }
-};
