@@ -1,15 +1,17 @@
 <!doctype html>
-<html lang="en" class="in-card">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nasdock: how far could a stock move in three days?</title>
-  <meta name="description" content="Pick one of 100 well-known US stocks and see how far its price will probably move in the next three trading days. Free and educational, not investment advice.">
+  <meta name="description" content="Pick a made-up company and see how far its price will probably move in the next three trading days. Free and educational, not investment advice.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <script>
     (function () {
       var t = null;
-      try { t = localStorage.getItem('nasdock-theme'); } catch (e) { /* storage blocked */ }
+      // On the portfolio, 'theme' is the choice made there. index.html?card shows the game alone, for a small frame.
+      try { t = localStorage.getItem('nasdock-theme') || localStorage.getItem('theme'); } catch (e) { /* storage blocked */ }
+      if (new URLSearchParams(location.search).has('card')) document.documentElement.classList.add('in-card');
       if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       document.documentElement.dataset.theme = t;
     })();
@@ -27,6 +29,7 @@
       <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.200A8.200 8.200 0 0 1 9.800 4a8.200 8.200 0 1 0 10.200 10.200Z"/></svg>
     </button>
   </header>
+  <p class="home"><a href="/#project-nasdock">Back to portfolio</a></p>
   <p id="message" role="status">Loading…</p>
   <main id="main" hidden>
     <section class="intro">
