@@ -1,7 +1,7 @@
 import { moreProjects, paperUrl } from '../data';
+import AirsGame from './AirsGame';
 import CipherDemo from './CipherDemo';
 import ScoreDemo from './ScoreDemo';
-import TrafficDemo from './TrafficDemo';
 
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 
@@ -21,21 +21,26 @@ export default function Projects() {
           <ScoreDemo />
         </article>
 
-        <article id="project-airs" className="card">
-          <h3>Automated Incident Response System</h3>
-          <p className="quip">Launch an attack. I'll wait.</p>
-          <p>Detects and responds to network threats automatically, with IP blocking, alerting and a monitoring dashboard. Random Forest classifier with SMOTE and Optuna, reaching 94.7% accuracy on UNSW-NB15.</p>
-          <p className="links">
-            <a href={paperUrl} {...external}>Read the paper</a>
-            <a href="https://github.com/believeinakshat/AIRS" {...external}>View AIRS code</a>
-          </p>
-          <TrafficDemo />
+        <article id="project-airs" className="card wide">
+          <div>
+            <h3>Automated Incident Response System</h3>
+            <p className="quip">Spot the attack. I'll wait.</p>
+            <p>Detects network attacks and logs a simulated block for each one, with a monitoring dashboard and a playable mode. Random Forest classifier with SMOTE and Optuna, reaching 90.1% accuracy on 175,341 UNSW-NB15 test connections.</p>
+            <p className="links">
+              <a href="/airs/index.html">Open the full dashboard</a>
+              <a href={paperUrl} {...external}>Read the paper</a>
+              <a href="https://github.com/believeinakshat/AIRS" {...external}>View AIRS code</a>
+            </p>
+          </div>
+          <AirsGame />
         </article>
 
-        <article id="project-axcrypt" className="card">
-          <h3>Axcrypt</h3>
-          <p className="quip">Tell it a secret. It won't repeat it.</p>
-          <p>Python application for encrypting and decrypting data using AES. Developed in a team of two.</p>
+        <article id="project-axcrypt" className="card wide">
+          <div>
+            <h3>Axcrypt</h3>
+            <p className="quip">Tell it a secret. It won't repeat it.</p>
+            <p>Python application for encrypting and decrypting data using AES. Developed in a team of two.</p>
+          </div>
           <CipherDemo />
         </article>
       </div>
