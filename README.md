@@ -1,0 +1,46 @@
+# Akshat Sharma: portfolio
+
+Source for [believeinakshat.vercel.app](https://believeinakshat.vercel.app), an interactive single-page portfolio built with React 18, TypeScript, Vite and Three.js.
+
+## Highlights
+
+- **Shader-rendered star and black hole** in the opening section, written in GLSL and drawn with Three.js. It is loaded separately, so the text appears first.
+- **Playable projects:** the AIRS threat game, a Nebula scoring demo and AES encryption that runs in the browser.
+- **Light and dark themes**, keyboard access, and reduced motion for visitors who ask for it.
+
+## Run it
+
+Needs Node.js 20 or 22.
+
+```
+npm install
+npm run dev         # http://localhost:5173
+npm run typecheck
+npm run lint
+npm run build       # production files in dist/
+```
+
+Vercel publishes every change to `main`.
+
+## Project layout
+
+| Path | What it holds |
+|---|---|
+| `src/data/index.ts` | All jobs, skills, projects and certifications. Most text changes start here. |
+| `src/components/sections/` | One file for each section of the page |
+| `src/components/demos/` | The interactive demos inside the project cards |
+| `src/components/portal/` | The star and black hole, with their shaders |
+| `src/components/layout/` | Header and logo |
+| `src/hooks/` | Theme and active section |
+| `src/index.css` | All styles and theme colours |
+| `public/airs/` | A generated copy of the AIRS dashboard. Do not edit it here. |
+
+## Updating the AIRS copy
+
+The original lives in the [AIRS repository](https://github.com/believeinakshat/AIRS). Change it there, then run this from the AIRS folder:
+
+```
+python -m airs.export ../Portfolio/public/airs
+```
+
+It replays saved results from the [UNSW-NB15 dataset](https://research.unsw.edu.au/projects/unsw-nb15-dataset) by Nour Moustafa and Jill Slay.

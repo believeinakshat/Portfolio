@@ -8,7 +8,7 @@ const Game = (() => {
   const WAVES = [{ until: 6, seconds: 15 }, { until: 13, seconds: 12 }, { until: ROUND, seconds: 9 }];
   const RANKS = [[18, 'Cyber guardian'], [15, 'Threat hunter'], [11, 'Analyst'], [0, 'Trainee']];
 
-  // In the portfolio card there are no clue bars: players judge by how the connection looks.
+  // In a small frame (index.html?card) there are no clue bars: players judge by how the connection looks.
   const card = document.documentElement.classList.contains('in-card');
   const looksBad = (row) => !row.dbytes || row.ct_dst_src_ltm >= 8;
 
@@ -342,7 +342,7 @@ const Game = (() => {
       $('g-sound').onclick = () => { setSound(!sound); beep(520, 660); };
       setSound(recall('sound') === 'on');
       document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
-      // Inside the portfolio card, scrolling away pauses the round.
+      // In a small frame, scrolling away pauses the round.
       if (card) new IntersectionObserver(([entry]) => { if (!entry.isIntersecting) pause(); }).observe($('arena'));
       document.addEventListener('keydown', (event) => {
         if (view !== 'game' || event.repeat || event.ctrlKey || event.metaKey || event.altKey) return;

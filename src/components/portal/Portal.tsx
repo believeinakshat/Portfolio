@@ -3,7 +3,7 @@ import {
   BufferAttribute, BufferGeometry, Camera, ClampToEdgeWrapping, Data3DTexture, LinearFilter, LinearMipmapLinearFilter, Matrix3, Mesh,
   PlaneGeometry, Points, RedFormat, RepeatWrapping, Scene, ShaderMaterial, Vector2, Vector3, WebGLRenderer, WebGLRenderTarget,
 } from 'three';
-import { finishFragment, gasFragment, holeFragment, particleFragment, particleVertex, screenVertex, shellFragment, shellVertex, starFragment } from './portalShaders';
+import { finishFragment, gasFragment, holeFragment, particleFragment, particleVertex, screenVertex, shellFragment, shellVertex, starFragment } from './shaders';
 
 const FOCAL = 2;
 const DISK_EDGE = 9;

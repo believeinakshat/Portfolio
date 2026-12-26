@@ -1,5 +1,5 @@
 import { BookOpenText, Certificate } from '@phosphor-icons/react';
-import { certifications, paperUrl } from '../data';
+import { certifications, paperUrl } from '../../data';
 
 export default function Credentials() {
   return (

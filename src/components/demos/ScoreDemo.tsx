@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { scoreWeights } from '../data';
+import { scoreWeights } from '../../data';
 
 export default function ScoreDemo() {
   const [values, setValues] = useState(() => scoreWeights.map((metric) => metric.start));
