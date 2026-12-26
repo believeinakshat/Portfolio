@@ -168,6 +168,7 @@ export const skills: Skill[] = [
 ];
 
 export const certifications = [
+  { name: '60-hour internship programme', issuer: 'Nayi Rahein', date: 'Oct 2024 to Jun 2025' },
   { name: 'Explore Generative AI with the Vertex AI Gemini API', issuer: 'Google Cloud', date: 'Jun 2025' },
   { name: 'Develop GenAI Apps with Gemini and Streamlit', issuer: 'Google Cloud', date: 'May 2025' },
   { name: 'Introduction to Industry 4.0 and Industrial Internet of Things', issuer: 'IIT Kharagpur (NPTEL)', date: 'May 2025' },
