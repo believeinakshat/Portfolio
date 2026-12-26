@@ -1,54 +1,38 @@
-import React, { useEffect } from 'react';
-import { ThemeProvider } from './context/ThemeContext';
-import Navbar from './components/Navbar';
-import HeroSection from './components/sections/HeroSection';
-import AboutSection from './components/sections/AboutSection';
-import SkillsSection from './components/sections/SkillsSection';
-import ExperienceSection from './components/sections/ExperienceSection';
-import ProjectsSection from './components/sections/ProjectsSection';
-import ContactSection from './components/sections/ContactSection';
-import Footer from './components/Footer';
+import { useCallback, useState } from 'react';
+import About from './components/About';
+import Contact from './components/Contact';
+import Credentials from './components/Credentials';
+import Delivery from './components/Delivery';
+import Header from './components/Header';
+import Hero from './components/Hero';
+import Journey from './components/Journey';
+import Projects from './components/Projects';
+import Skills from './components/Skills';
 
-function App() {
-  // Implement smooth scrolling for anchor links
-  useEffect(() => {
-    const handleLinkClick = (e: MouseEvent) => {
-      const target = e.target as HTMLElement;
-      if (target.tagName === 'A') {
-        const href = target.getAttribute('href');
-        if (href && href.startsWith('#')) {
-          e.preventDefault();
-          const element = document.querySelector(href);
-          if (element) {
-            window.scrollTo({
-              top: element.getBoundingClientRect().top + window.scrollY - 80, 
-              behavior: 'smooth',
-            });
-          }
-        }
-      }
-    };
+export default function App() {
+  const [job, setJob] = useState('bookmag');
 
-    document.addEventListener('click', handleLinkClick);
-    return () => document.removeEventListener('click', handleLinkClick);
+  const openTicket = useCallback((id: string) => {
+    setJob(id);
+    document.getElementById('journey')?.scrollIntoView();
   }, []);
 
   return (
-    <ThemeProvider>
-      <div className="min-h-screen bg-light-100 dark:bg-dark-800 transition-colors duration-300">
-        <Navbar />
-        <main>
-          <HeroSection />
-          <AboutSection />
-          <SkillsSection />
-          <ExperienceSection />
-          <ProjectsSection />
-          <ContactSection />
-        </main>
-        <Footer />
-      </div>
-    </ThemeProvider>
+    <>
+      <a className="skip" href="#main">Skip to content</a>
+      <Header />
+      <main id="main">
+        <Hero />
+        <div className="sheet">
+          <Journey selected={job} onSelect={setJob} />
+          <Delivery />
+          <Projects />
+          <Skills onShow={openTicket} />
+          <Credentials />
+          <About />
+        </div>
+      </main>
+      <Contact />
+    </>
   );
 }
-
-export default App;
