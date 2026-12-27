@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Gola">
+  <defs>
+    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="30" x2="370" y1="0" y2="0"><stop offset="0" stop-color="#006D77"/><stop offset="0.24" stop-color="#25CED1"/><stop offset="0.5" stop-color="#FFDDD2"/><stop offset="0.76" stop-color="#6987C9"/><stop offset="1" stop-color="#9A2CA0"/></linearGradient>
+    <filter id="glow" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <rect width="400" height="400" rx="92" fill="#000"/>
+  <path d="M30 256A182 182 0 0 1 370 256A214 214 0 0 0 30 256Z" fill="url(#sky)" filter="url(#glow)" opacity="0.8"/>
+  <path d="M30 256A182 182 0 0 1 370 256A214 214 0 0 0 30 256Z" fill="url(#sky)"/>
+  <circle cx="200" cy="112" r="20" fill="#FFDDD2"/>
+  <circle cx="134" cy="126" r="11" fill="#25CED1"/>
+  <circle cx="266" cy="126" r="11" fill="#6987C9"/>
+</svg>

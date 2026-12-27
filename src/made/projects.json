@@ -1,0 +1,232 @@
+[
+  {
+    "id": "portfolio", "name": "Portfolio", "logo": "/favicon.svg", "folder": ".",
+    "line": "A CV you can play with.",
+    "open": {"label": "Open the Portfolio", "href": "/"},
+    "code": "https://github.com/believeinakshat/Portfolio",
+    "facts": [["First version", "September 2025"], ["Redesigned", "December 2026"], ["Design language", "Soft glass"], ["Made by", "Akshat Sharma"]],
+    "idea": [
+      "A normal CV says \"trust me\". I wanted one that says \"go on, press it\".",
+      "So every skill comes with receipts, and every project has a card where you can try it."
+    ],
+    "steps": [
+      ["Facts first, fun later", "Before designing anything, I checked every role, date and project against my LinkedIn and GitHub."],
+      ["Made an entrance", "A star in light mode, a black hole in dark mode. You scroll straight through it. No seatbelt."],
+      ["Settled on soft glass", "If it sticks out, you can press it. If it's pressed in, it's chosen. One rule for the whole site."],
+      ["Let people touch things", "Spot an attack, guess a stock's next move or help Sam get healthier. All without leaving the page."],
+      ["Tidied up", "Every project went into one drawer. Press \"My projects\" and out they come."]
+    ],
+    "dropped": [
+      ["A folder with cards fanning out", "Very pretty. But each game opened in a pop-up, and nobody has ever wished for more pop-ups."],
+      ["Bright yellow and white light", "Lovely for a minute. Then it hurt to look at. Soft crimson and rose are kinder."]
+    ],
+    "skills": ["Product thinking", "Interface design", "UX review", "3D graphics", "Writing"],
+    "tools": [["Built with", ["React", "TypeScript", "Vite", "Three.js"]], ["Icons and font", ["Phosphor Icons", "Manrope"]], ["Runs on", ["GitHub", "Vercel"]], ["AI assistant", ["Claude Code"]]],
+    "colours": [["#2B2D42", "Navy", "Text and dark areas"], ["#8D99AE", "Grey-blue", "Soft lines and shadows"], ["#EDF2F4", "Off-white", "The page"], ["#EF233C", "Bright red", "Accent"], ["#D90429", "Deep red", "Logo and buttons"]],
+    "font": "Manrope",
+    "look": "\"Believe in Akshat\", packed into a square, with a small sun for the dot. Every project borrows it in its own colours.",
+    "limits": ["The companies on the NasDock card are made up, because real stock prices need the provider's permission."],
+    "credits": []
+  },
+  {
+    "id": "nebula", "name": "Nebula", "logo": "/logos/nebula.svg", "folder": null,
+    "line": "Every call counts. Literally.",
+    "open": {"label": "Try the scoring", "href": "/#project-nebula"},
+    "code": "https://github.com/believeinakshat/Nebula",
+    "facts": [["Made", "March 2026"], ["Design language", "Dark glass"], ["Made by", "Akshat Sharma"]],
+    "idea": [
+      "In real estate, a sale can take a long time. Everyone notices the sale. The calls and meetings behind it are easy to miss.",
+      "Nebula gives them all points, so the leaderboard can reward the work and not only the closing."
+    ],
+    "steps": [
+      ["Put a number on effort", "A lead is worth 1 point, a call or prospect 3, an RSVP 10, a meeting 15 and a sale 20."],
+      ["Made it a little competitive", "A leaderboard, badges and streaks, plus a conversion funnel and charts over time. All from that one score."],
+      ["Kept the spreadsheet people happy", "Results can be saved to Excel or CSV."]
+    ],
+    "dropped": [],
+    "skills": ["Real estate sales", "Data visualisation", "Dashboard design"],
+    "tools": [["Built with", ["Next.js", "React", "TypeScript", "Tailwind CSS"]], ["Charts and motion", ["Recharts", "Framer Motion"]], ["Files", ["SheetJS (xlsx)"]]],
+    "colours": [["#020617", "Night", "Background"], ["#38BDF8", "Sky blue", "Main colour"], ["#4F46E5", "Indigo", "Accent"], ["#E5E7EB", "Light grey", "Text"], ["#1F2937", "Slate", "Borders"]],
+    "font": "The browser's own",
+    "look": "Dark, see-through panels with a soft glow.",
+    "limits": ["The sliders on my Portfolio use Nebula's real points. The numbers they start with are examples."],
+    "credits": []
+  },
+  {
+    "id": "airs", "name": "A.I.R.S.", "full": "Automated Incident Response System", "logo": "/airs/icon.svg", "folder": "../AIRS",
+    "line": "Spots network attacks, then dares you to do it.",
+    "open": {"label": "Open A.I.R.S.", "href": "/airs/index.html"},
+    "code": "https://github.com/believeinakshat/AIRS",
+    "facts": [["First version", "January to July 2025"], ["Rebuilt", "December 2026"], ["Design language", "Dark sci-fi game"], ["Published", "Springer, ICT4SD 2025"]],
+    "idea": [
+      "A network attack doesn't introduce itself. It hides among thousands of ordinary connections, and nobody can read them all. So a model reads them first and logs a response.",
+      "The game came later. An accuracy figure doesn't mean much until you've tried to beat it."
+    ],
+    "steps": [
+      ["Taught it to spot trouble", "A Random Forest, trained on the UNSW-NB15 dataset. SMOTE balanced the classes and Optuna chose the settings."],
+      ["Published, not just posted", "The paper was presented at ICT4SD 2025 and published by Springer."],
+      ["Took it apart again", "Awkward discovery: the old detector never raised an alert. Its settings were chosen on the test file, and the dashboard showed made-up numbers. All three had to go."],
+      ["Gave it a fair exam", "One attempt, on 175,341 connections it never learned from. It got 90.1% accuracy."],
+      ["Brought in a rival", "Gradient boosting tried the same files and didn't beat the first recipe. So the first one kept its job."],
+      ["Turned it into a game", "You get 20 real connections. Drag them into the globe to allow them, or throw them away to block them. Then see whether you beat the model."]
+    ],
+    "dropped": [
+      ["Yellow and black, then neon pink and cyan", "Red and blue won because they mean something here. Red is an attack, blue is safe."],
+      ["A clue that was too good", "Time-to-live values predict attacks well, but probably only because of how the lab network was set up. The second model has to manage without them."]
+    ],
+    "skills": ["Machine learning", "Cybersecurity", "Fair testing", "Research writing", "Game design"],
+    "tools": [["Model", ["Python", "scikit-learn", "imbalanced-learn (SMOTE)", "Optuna", "pandas", "NumPy"]], ["Page and game", ["HTML", "CSS", "JavaScript"]], ["Tests", ["pytest"]], ["AI assistant", ["Claude Code"]]],
+    "colours": [["#020A18", "Page", "Background"], ["#0A9CF5", "Blue", "Safe"], ["#FF184C", "Red", "Attack, and the logo"], ["#FFCCDC", "Pink", "Headings"], ["#FFC05C", "Amber", "Missed attacks"]],
+    "font": "Rajdhani and IBM Plex Sans",
+    "look": "Always dark, with cut corners, like the screens in a sci-fi game.",
+    "limits": ["Blocking is simulated. Nothing on a real network changes.", "It reads saved traffic files, not live traffic.", "It misses some attacks. The sneakiest kind, Fuzzers, was caught only about 27 times in 100."],
+    "credits": [["The paper on Springer", "https://doi.org/10.1007/978-3-032-06694-7_50"], ["UNSW-NB15 dataset, by Nour Moustafa and Jill Slay", "https://research.unsw.edu.au/projects/unsw-nb15-dataset"]]
+  },
+  {
+    "id": "healthwise", "name": "HealthWise", "logo": "/healthwise/icon.svg", "folder": "../healthWise",
+    "line": "Know your risk before you feel it.",
+    "open": {"label": "Open HealthWise", "href": "/healthwise/index.html"},
+    "code": "https://github.com/believeinakshat/healthWise",
+    "facts": [["First version", "May 2025"], ["Rebuilt", "December 2026"], ["Design language", "Claymorphism"], ["Made by", "Akshat Sharma"]],
+    "idea": [
+      "Diabetes, heart disease and kidney disease can build up quietly for years. A few simple questions can tell you when it's worth seeing a doctor.",
+      "The result had to make sense to everyone, including people who hate percentages. So your risk is a bowl of 100 beads, one for each person like you."
+    ],
+    "steps": [
+      ["Started with AI", "The first version asked an AI model for health insights. Its risk percentages didn't come from a medical source."],
+      ["Threw that out", "Health advice needs a source you can check. So the AI went, and published medical scores took its place."],
+      ["Went from one check to three", "Type 2 diabetes first, then heart disease and stroke, then chronic kidney disease. Your answers carry over, so nobody types their age three times."],
+      ["Owned up to the limits", "Every score is less accurate for some people. The page says where, with the studies behind it."],
+      ["Met Sam", "Sam is made up. Change a habit and watch Sam's risk drop. It's easier to play with someone else's health than your own."]
+    ],
+    "dropped": [
+      ["AI answers", "Nobody could check them, and your answers would have left your device."],
+      ["Accounts and saved results", "Nothing is saved or sent, so there's nothing to leak."]
+    ],
+    "skills": ["Health research", "Plain-language writing", "UX design", "Accessibility", "Privacy by design"],
+    "tools": [["Built with", ["Next.js", "React", "TypeScript", "Tailwind CSS"]], ["Medical scores", ["FINDRISC", "Framingham 2008", "SCORED"]], ["AI assistant", ["Claude Code"]]],
+    "colours": [["#27425B", "Navy", "Text and main button"], ["#5376D7", "Blue", "Sliders and bars"], ["#A981F3", "Violet", "Chosen buttons"], ["#F390C7", "Pink", "Beads at risk"], ["#BBF1D1", "Mint", "The other beads"], ["#F3E2B9", "Sand", "Warnings"], ["#FF00FF", "Magenta", "Thin edges only"]],
+    "font": "Manrope",
+    "look": "Soft clay shapes that sink in when you press them. The logo is a ribbon folded into a medical cross.",
+    "limits": ["It estimates your risk. It can't diagnose you. That's a doctor's job.", "It isn't meant for anyone under 18 or pregnant.", "The scores were built in Finland and the United States, so they may fit other people less well."],
+    "credits": [["FINDRISC, Canadian Task Force", "https://canadiantaskforce.ca/tools-resources/type-2-diabetes-2/type-2-diabetes-clinician-findrisc/"], ["Framingham Heart Study", "https://www.framinghamheartstudy.org/fhs-risk-functions/cardiovascular-disease-10-year-risk/"], ["SCORED, Weill Cornell Medicine", "https://news.weill.cornell.edu/news/2008/02/simple-screening-questionnaire-for-kidney-disease-outperforms-current-clinical-practice-guidelines"]]
+  },
+  {
+    "id": "nasdock", "name": "NasDock", "logo": "/nasdock/icon.svg", "folder": "../Nasdock",
+    "line": "How far could a stock move in three days?",
+    "open": {"label": "Open NasDock", "href": "/nasdock/index.html"},
+    "code": "https://github.com/believeinakshat/Nasdock",
+    "facts": [["First version", "May to July 2024"], ["Rebuilt", "December 2026"], ["Design language", "Liquid glass"], ["Made by", "Akshat Sharma"]],
+    "idea": [
+      "Everyone wants to know if a stock will go up. I tried to answer that and, honestly, I couldn't. So NasDock asks a better question: how far could it move?",
+      "Less exciting at parties. But you can test the answer."
+    ],
+    "steps": [
+      ["Tried to guess the price", "The first version was a small desktop app that tried to predict the next price."],
+      ["Got humbled", "Tested properly, guessing up or down did no better than saying \"same as today\"."],
+      ["Changed the question", "Now it gives a range for the next three trading days, meant to hold the price 8 times out of 10."],
+      ["Made the network earn its place", "Nine small networks were trained, and the best one stayed. For 11 of the 100 stocks a simple average is used instead, and the page says so."],
+      ["Tested it on later dates", "In 49,400 checks on dates it never trained on, 78 in 100 prices ended inside the range."],
+      ["Let you have a go", "Guess what a made-up stock did next, and see if you beat the network."]
+    ],
+    "dropped": [
+      ["An up or down prediction", "It would have looked impressive. It would also have been wrong."],
+      ["Real prices on my Portfolio", "The price source is for personal use, so the public copy uses companies that don't exist."],
+      ["The first logos", "A candle N, a sailboat and an anchor arrow. The one that stayed is an N and D with an arrow cut out, sitting on a boat. It is called NasDock, after all."]
+    ],
+    "skills": ["Deep learning", "Data analysis", "Fair testing", "Data visualisation", "Interface design"],
+    "tools": [["Model", ["Python", "Keras", "TensorFlow", "pandas", "NumPy"]], ["Prices", ["yfinance"]], ["Page and game", ["HTML", "CSS", "JavaScript"]], ["Tests", ["pytest"]], ["AI assistant", ["Claude Code"]]],
+    "colours": [["#FF9F1C", "Orange", "Buttons and the boat"], ["#FFBF69", "Soft amber", "Notes"], ["#FFFFFF", "White", "Glass"], ["#CBF3F0", "Pale mint", "Soft areas"], ["#2EC4B6", "Teal", "Charts and outlines"]],
+    "font": "Manrope",
+    "look": "Clear glass that bends what's behind it. Green and red are saved for prices going up and down.",
+    "limits": ["It's a learning project, not investment advice. Please don't bet the rent on it.", "It only sees past prices. News and company results are a complete surprise to it.", "About 2 in 10 prices still end outside the range."],
+    "credits": [["yfinance", "https://github.com/ranaroussi/yfinance"], ["TradingView chart widget", "https://www.tradingview.com/widget/"]]
+  },
+  {
+    "id": "axcrypt", "name": "AxCrypt", "logo": "/logos/axcrypt.svg", "folder": null,
+    "line": "Tell it a secret. It won't repeat it.",
+    "open": {"label": "Play the game", "href": "/#project-axcrypt"},
+    "code": "https://github.com/YatharthChamoli/AxCrypt",
+    "facts": [["Made", "March to April 2024"], ["Made by", "A team of two"], ["Game design", "Soft glass"]],
+    "idea": [
+      "Type a message, enter a password, and it turns into gibberish. Enter the password again and it comes back.",
+      "That was the whole plan. Two people, one window."
+    ],
+    "steps": [
+      ["Built it together", "A desktop app in Python and Tkinter. A box for the message, one for the password, and three buttons: encrypt, decrypt and reset."],
+      ["Found the catch", "The original uses Base64, which hides a message but doesn't protect it. The password was also the same for everyone. Not ideal for secrets."],
+      ["Made a version that really locks", "The one on my Portfolio uses AES with a new random key each time, right in your browser. Same idea, new code."],
+      ["Dared people to break it", "Three locked messages. The first falls over, the second has a lazy password, and the third would keep your computer busy for longer than the universe has existed."]
+    ],
+    "dropped": [
+      ["Base64 as a lock", "It's more of a curtain. Anyone can pull it back, no password needed."],
+      ["One password for everyone", "My version makes its own key and never shows it to anyone."]
+    ],
+    "skills": ["Python", "Desktop app design", "Encryption basics", "Game design", "Teamwork"],
+    "tools": [["The original", ["Python", "Tkinter", "Base64"]], ["The web game", ["React", "TypeScript", "Web Crypto (AES-GCM, 256-bit)"]]],
+    "colours": [["#ED3833", "Red", "The Encrypt button"], ["#00BD56", "Green", "The Decrypt button"], ["#1089FF", "Blue", "The Reset button"], ["#FFFFFF", "White", "Text boxes, and the padlock"], ["#000000", "Black", "Labels, and the A"]],
+    "font": "Manrope",
+    "look": "All five colours come from the original app: one plain window with bright buttons. The logo is newer. Its tile is laid out like the app's three buttons, behind a padlock with an A for its keyhole.",
+    "limits": ["Don't use the original for real secrets. It hides text but doesn't protect it.", "It's a team project, and the original code is on my teammate's GitHub."],
+    "credits": [["The original code, on YatharthChamoli's GitHub", "https://github.com/YatharthChamoli/AxCrypt"]]
+  },
+  {
+    "id": "games", "name": "Game Sales", "full": "Video Game Sales Analysis", "logo": "/logos/games.svg", "folder": null,
+    "line": "What sells, where, and when.",
+    "open": {"label": "See the results", "href": "/#project-games"},
+    "code": "https://github.com/YatharthChamoli/Video-Game-Sales-Analysis",
+    "facts": [["Made", "March to April 2024"], ["Made by", "A team of three"], ["Data", "16,598 games"], ["Demo design", "Soft glass"]],
+    "idea": [
+      "Nobody has ever enjoyed reading a table of 16,598 games. The story inside it is better: when sales peaked, where games sold and which kinds people bought."
+    ],
+    "steps": [
+      ["Cleaned up first", "271 games had no year and 58 had no publisher. We filled those gaps before going further."],
+      ["Drew it from every side", "Publishers, genres, platforms, years and regions. Bars, lines, scatter plots and, yes, word clouds."],
+      ["Found the story", "Sales peaked in 2008. North America bought almost half of all copies, and 1 in every 5 was an action game."],
+      ["Tried predicting sales", "Linear regression, nearest neighbours, trees, support vectors and XGBoost all had a go at a game's worldwide sales."],
+      ["Made a dashboard", "The same data in Tableau, for people who'd rather click than read code."]
+    ],
+    "dropped": [
+      ["Bragging about the predictions", "The models were given each region's sales, and worldwide sales are just those added up. A high score there proves very little."]
+    ],
+    "skills": ["Data analysis", "Data cleaning", "Data visualisation", "Teamwork"],
+    "tools": [["Analysis", ["Python", "NumPy", "Pandas"]], ["Charts", ["Matplotlib", "seaborn", "Plotly", "Tableau"]], ["Models", ["scikit-learn", "XGBoost"]]],
+    "colours": [["#2B2D42", "Navy", "The tile"], ["#EDF2F4", "Off-white", "The controller"], ["#EF233C", "Bright red", "The bars"]],
+    "font": "Manrope",
+    "look": "A controller with a small bar chart for buttons, drawn for the Portfolio.",
+    "limits": ["The data thins out after 2015, so the chart stops there.", "It's a team project, and the original code is on my teammate's GitHub.", "The chart on my Portfolio is new. I added up its numbers from the project's own data."],
+    "credits": [["The original code and data, on YatharthChamoli's GitHub", "https://github.com/YatharthChamoli/Video-Game-Sales-Analysis"]]
+  },
+  {
+    "id": "gola", "name": "Gola", "logo": "/gola/icon.svg", "folder": "../tempp",
+    "line": "A globe you can fly through.",
+    "open": {"label": "Open Gola", "href": "/gola/index.html"},
+    "code": null,
+    "facts": [["First version", "January 2026"], ["Rebuilt", "December 2026"], ["Design language", "Frosted glass over 3D"], ["The name", "Hindi for ball or globe"]],
+    "idea": [
+      "It started as PORTA, a futuristic concept website. The globe and its particles were the best part, so everything else went.",
+      "Then came the obvious question: what if some of the globes were real?"
+    ],
+    "steps": [
+      ["Kept only the globe", "No text, no menus, no forms. Just light, particles and your mouse."],
+      ["Added a journey", "Scroll and you go around it, over it, under it, then in one side and out the other."],
+      ["Made four globes", "Aurora is its own thing. The star and black hole come from my Portfolio, and the shield from A.I.R.S."],
+      ["Went to space", "The Moon, Earth and Mars use real maps. The Sun follows live readings of its activity, so it has calm days and restless ones."],
+      ["Built the Solar System to scale", "True sizes, distances and positions, within 0.1 degrees of NASA's figures on the day I checked. Space turns out to be mostly empty."],
+      ["Let you take one home", "Save any view as a wallpaper the size of your screen."]
+    ],
+    "dropped": [
+      ["The PORTA website", "A concept with a lot of pages and nothing real behind them."],
+      ["Other names", "Halo, Orbit, Lumen, Drift and Aura. All very serious. Gola is more fun to say."],
+      ["Flying through the real planets", "Going through a ball of light feels right. Going through the Moon just feels rude."]
+    ],
+    "skills": ["3D graphics", "Shader programming", "Working with space data", "Interaction design"],
+    "tools": [["Built with", ["Next.js", "React", "TypeScript", "Tailwind CSS"]], ["3D", ["Three.js", "React Three Fiber", "GLSL shaders"]], ["AI assistant", ["Claude Code"]]],
+    "colours": [["#000000", "Black", "Background"], ["#25CED1", "Aqua", "Main colour"], ["#9A2CA0", "Purple", "Second colour, and one end of the horizon"], ["#6987C9", "Blue", "In the logo"], ["#FFFFFF", "White", "Text"], ["#FFDDD2", "Peach", "The logo's letters and light"], ["#3F334D", "Plum", "Buttons and panels"], ["#006D77", "Teal", "The horizon's other end"]],
+    "font": "Your device's own",
+    "look": "The logo is a planet's horizon at twilight, with a few sparks lifting off. The rest is almost nothing but globe, with a few frosted glass buttons that fade away in full screen.",
+    "limits": ["The Sun, Venus, Saturn, Uranus and Neptune are drawn. The others use real maps.", "You travel much faster than light. Otherwise you'd be here for hours."],
+    "credits": [["Moon maps, NASA's Scientific Visualization Studio", "https://science.nasa.gov/svs/cgi-moon-kit"], ["Star maps, NASA's Scientific Visualization Studio, with ESA/Gaia/DPAC", "https://science.nasa.gov/svs/deep-star-maps-2020"], ["Mars map, NASA and USGS", "https://astrogeology.usgs.gov/search/map/mars_viking_colorized_global_mosaic_232m"], ["Planet positions, NASA JPL", "https://ssd.jpl.nasa.gov/planets/approx_pos.html"], ["Live solar readings, NOAA", "https://www.swpc.noaa.gov/products/goes-x-ray-flux"]],
+    "note": "The Chandrayaan-3 landing site comes from ISRO. NASA, USGS, NOAA, ESA and ISRO do not endorse this project."
+  }
+]
