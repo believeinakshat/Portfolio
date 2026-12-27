@@ -104,7 +104,9 @@ button:disabled { box-shadow: none; opacity: 0.45; cursor: default; background: 
 .handle { color: var(--link); }
 .intro-side > div:first-child > p { font-size: 19px; max-width: 46ch; }
 .intro-side .cta { margin-top: 28px; }
-.portal-spot { height: min(74vh, 46vw); }
+.portal-spot { position: relative; display: grid; place-items: center; height: min(74vh, 46vw); }
+button.secret-door, button.secret-door:active { width: min(66%, 46vh); aspect-ratio: 1; padding: 0; border: 0; border-radius: 50%; background: none; box-shadow: none; cursor: pointer; }
+.whisper { position: absolute; bottom: 2%; margin: 0; font-size: 16px; text-align: center; pointer-events: none; }
 .motion { position: absolute; right: max(16px, (100vw - 1240px) / 2); bottom: 28px; width: 44px; height: 44px; min-height: 44px; padding: 0; box-shadow: 0 4px 12px #0b0c1a26; }
 .arrival { position: relative; color: var(--ink); background: var(--page); padding: 72px 0 24px; }
 .travels .arrival { position: absolute; inset: 0; display: grid; align-items: center; background: none; padding: 80px 0; opacity: calc((var(--trip, 0) - 0.84) * 8); transform: scale(calc(0.86 + var(--trip, 0) * 0.14)); }
@@ -250,6 +252,8 @@ textarea.locked { background: #2b2d42; color: #edf2f4; overflow-wrap: anywhere; 
   .theme { position: absolute; top: 16px; right: 16px; box-shadow: 0 4px 12px #0b0c1a26; }
   .intro-side { grid-template-rows: auto minmax(0, 1fr); padding-block: 72px 92px; gap: 12px; }
   .portal-spot { height: 100%; min-height: 240px; }
+  .whisper { bottom: auto; padding: 8px 16px; border-radius: 999px; background: var(--card); white-space: nowrap; }
+  .whisper:empty { display: none; }
   .intro-side .cta { margin-top: 20px; }
   .motion { right: 16px; bottom: 96px; }
   .intro-side, .contact .wrap, .projects, .projects .wide, .skills, .paper { grid-template-columns: minmax(0, 1fr); }
