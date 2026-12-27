@@ -2,8 +2,9 @@ import { useRef, useState } from 'react';
 import type { KeyboardEvent } from 'react';
 import { ArrowCounterClockwise, ArrowRight } from '@phosphor-icons/react';
 import { stages } from '../../data';
+import Particles from '../effects/Particles';
 
-export default function Delivery() {
+export default function Delivery({ playing }: { playing: boolean }) {
   const [active, setActive] = useState(0);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
   const last = active === stages.length - 1;
@@ -20,7 +21,8 @@ export default function Delivery() {
 
   return (
     <section id="bookmag" className="wrap" aria-labelledby="bookmag-title">
-      <div className="blue">
+      <div className="blue starry">
+        <Particles panel playing={playing} />
         <h2 id="bookmag-title">BookMAG: from blank page to a team of 8</h2>
         <div className="stages" role="tablist" aria-label="Delivery stages" onKeyDown={onKey}>
           {stages.map((stage, i) => (
