@@ -173,9 +173,9 @@
   {
     "id": "games", "name": "Game Sales", "full": "Video Game Sales Analysis", "logo": "/logos/games.svg", "folder": null,
     "line": "What sells, where, and when.",
-    "open": {"label": "See the results", "href": "/#project-games"},
+    "open": {"label": "Open Game Sales", "href": "/games/index.html"},
     "code": "https://github.com/YatharthChamoli/Video-Game-Sales-Analysis",
-    "facts": [["Made", "March to April 2024"], ["Made by", "A team of three"], ["Data", "16,598 games"], ["Demo design", "Soft glass"]],
+    "facts": [["Made", "March to April 2024"], ["Made by", "A team of three"], ["Data", "16,598 games"], ["Design language", "Liquid glass"]],
     "idea": [
       "Nobody has ever enjoyed reading a table of 16,598 games. The story inside it is better: when sales peaked, where games sold and which kinds people bought."
     ],
@@ -184,17 +184,17 @@
       ["Drew it from every side", "Publishers, genres, platforms, years and regions. Bars, lines, scatter plots and, yes, word clouds."],
       ["Found the story", "Sales peaked in 2008. North America bought almost half of all copies, and 1 in every 5 was an action game."],
       ["Tried predicting sales", "Linear regression, nearest neighbours, trees, support vectors and XGBoost all had a go at a game's worldwide sales."],
-      ["Made a dashboard", "The same data in Tableau, for people who'd rather click than read code."]
+      ["Made a dashboard", "The same data in Tableau, for people who'd rather click than read code."], ["Turned every game into a dot on a globe", "In December 2026 I ran the data again for my Portfolio. 1,101 games, under 7%, sold half of all copies. Only 1 in 8 sold a million. And in Japan, role-play was 27% of sales, against under 8% everywhere else."]
     ],
     "dropped": [
       ["Bragging about the predictions", "The models were given each region's sales, and worldwide sales are just those added up. A high score there proves very little."]
     ],
     "skills": ["Data analysis", "Data cleaning", "Data visualisation", "Teamwork"],
     "tools": [["Analysis", ["Python", "NumPy", "Pandas"]], ["Charts", ["Matplotlib", "seaborn", "Plotly", "Tableau"]], ["Models", ["scikit-learn", "XGBoost"]]],
-    "colours": [["#2B2D42", "Navy", "The tile"], ["#EDF2F4", "Off-white", "The controller"], ["#EF233C", "Bright red", "The bars"]],
+    "colours": [["#162125", "Dark Jungle Green", "The tile, the night sky and the text"], ["#E3EBEE", "Bright Gray", "The controller, and the frosted glass"], ["#A3AEB3", "Metallic Silver", "The quieter games"], ["#F09848", "Royal Orange", "The hits, and the glow"], ["#B2031A", "Cadmium Purple", "Buttons, numbers and the light in the globes. Yes, it's red"]],
     "font": "Manrope",
-    "look": "A controller with a small bar chart for buttons, drawn for the Portfolio.",
-    "limits": ["The data thins out after 2015, so the chart stops there.", "It's a team project, and the original code is on my teammate's GitHub.", "The chart on my Portfolio is new. I added up its numbers from the project's own data."],
+    "look": "A controller with a small bar chart for buttons, drawn for the Portfolio. The page is frosted glass over warm silk. The globes borrow Gola's flowing light, and games burst out under your cursor.",
+    "limits": ["The data thins out after 2015, so the year view stops there. The 271 games with no year sit that one out.", "It's a team project, and the original code is on my teammate's GitHub.", "The dots on my Portfolio are new. I ran the project's own data again to make them."],
     "credits": [["The original code and data, on YatharthChamoli's GitHub", "https://github.com/YatharthChamoli/Video-Game-Sales-Analysis"]]
   },
   {
