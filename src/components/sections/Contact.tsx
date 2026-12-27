@@ -1,9 +1,10 @@
 import { useState } from 'react';
 import { CheckCircle, CopySimple, GithubLogo, LinkedinLogo, MapPin } from '@phosphor-icons/react';
 import { person } from '../../data';
+import Particles from '../effects/Particles';
 import { HandleLogo } from '../layout/Logo';
 
-export default function Contact() {
+export default function Contact({ playing }: { playing: boolean }) {
   const [status, setStatus] = useState('');
 
   const copy = async () => {
@@ -16,7 +17,8 @@ export default function Contact() {
   };
 
   return (
-    <footer id="contact" className="contact">
+    <footer id="contact" className="contact starry">
+      <Particles panel playing={playing} />
       <div className="wrap">
         <div>
           <h2>You've read this far. You're starting to believe.</h2>
