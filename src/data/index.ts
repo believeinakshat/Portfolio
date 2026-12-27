@@ -59,8 +59,8 @@ export const experiences: Experience[] = [
     position: 'Property Consultant',
     company: 'Rainbow Properties LLC Dubai',
     duration: 'Nov 2025 - Feb 2026',
-    description: ['Handled client outreach, follow-ups and property sales in the Dubai real estate market.'],
-    technologies: ['Sales', 'Client Communication'],
+    description: ['Handled client outreach and follow-ups in the Dubai real estate market.'],
+    technologies: ['Client Communication'],
   },
   {
     id: 'iconma',
