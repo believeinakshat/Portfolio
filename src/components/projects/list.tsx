@@ -39,14 +39,15 @@ export const projects: Project[] = [
     id: 'games', name: 'Game Sales', logo: '/logos/games.svg',
     text: (
       <div className="project-text">
-        <LogoLink src="/logos/games.svg" href="/made/index.html#games" label="How Video Game Sales Analysis was made" />
+        <LogoLink src="/logos/games.svg" href="/games/index.html" label="Open Game Sales" />
         <div>
           <h3>Video Game Sales Analysis</h3>
           <p className="full-name">Team project, three people</p>
-          <p className="quip">What sells, where, and when.</p>
-          <p>Exploratory analysis of 16,598 video games by trend, region and genre, with a Tableau dashboard.</p>
+          <p className="quip">Half of all sales. Just 1,101 games.</p>
+          <p>We took 16,598 video games apart by year, region and genre, and built a Tableau dashboard. Here, every game is a dot on a globe. Go on, spin it.</p>
           <p className="tags"><span>Python</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span></p>
           <p className="links">
+            <a href="/games/index.html">Open Game Sales</a>
             <a href="https://github.com/YatharthChamoli/Video-Game-Sales-Analysis" {...external}>View the original code</a>
             <HowMade id="games" />
           </p>
