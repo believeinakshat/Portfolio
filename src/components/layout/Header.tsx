@@ -1,7 +1,7 @@
-import { EnvelopeSimple, Flask, House, Medal, MoonStars, Path, SuitcaseRolling, Sun, Toolbox } from '@phosphor-icons/react';
+import { EnvelopeSimple, Flask, House, Lightbulb, Medal, Path, SuitcaseRolling, Toolbox } from '@phosphor-icons/react';
 import { useActiveSection } from '../../hooks/useActiveSection';
-import { useTheme } from '../../hooks/useTheme';
 import { HandleLogo } from './Logo';
+import { ThemeButton } from './ThemeButton';
 
 /** `wide` items are left out of the phone menu, which has room for five. */
 const items = [
@@ -17,7 +17,6 @@ const ids = items.map((item) => item.id);
 
 export default function Header() {
   const active = useActiveSection(ids);
-  const { theme, toggle } = useTheme();
 
   return (
     <>
@@ -29,9 +28,8 @@ export default function Header() {
           </a>
         ))}
       </nav>
-      <button className="theme" onClick={toggle} aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}>
-        {theme === 'dark' ? <Sun size={24} weight="duotone" /> : <MoonStars size={24} weight="duotone" />}
-      </button>
+      <a className="made-link" href="/made/index.html" aria-label="How it was made" title="How it was made"><Lightbulb size={24} weight="duotone" aria-hidden="true" /></a>
+      <ThemeButton />
     </>
   );
 }
