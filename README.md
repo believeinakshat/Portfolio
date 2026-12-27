@@ -32,6 +32,7 @@ Vercel publishes every change to `main`.
 |---|---|
 | `src/data/index.ts` | All jobs, skills, projects and certifications. Most text changes start here. |
 | `src/components/sections/` | One file for each section of the page |
+| `src/components/projects/` | The project drawer, and each project's text (`list.tsx`) |
 | `src/components/demos/` | The interactive demos inside the project cards |
 | `src/components/portal/` | The star and black hole, with their shaders |
 | `src/components/layout/` | Header and logo |

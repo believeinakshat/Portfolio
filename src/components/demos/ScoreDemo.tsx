@@ -16,6 +16,7 @@ export default function ScoreDemo() {
             <input
               id={`score-${metric.id}`}
               type="range"
+              style={{ '--fill': `${(values[i] / metric.max) * 100}%` } as React.CSSProperties}
               min={0}
               max={metric.max}
               value={values[i]}

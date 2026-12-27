@@ -35,7 +35,7 @@ export default function Skills({ onShow }: { onShow: (id: string) => void }) {
                   <strong>{job ? job.short : place.name}</strong>
                   <span className="muted">{job ? job.position : place.note}</span>
                   {job
-                    ? <button className="link" onClick={() => onShow(id)}>Open the {job.short} ticket</button>
+                    ? <button onClick={() => onShow(id)}>Open the {job.short} ticket</button>
                     : <a href={place.href}>{place.action}</a>}
                 </li>
               );
