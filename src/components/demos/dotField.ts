@@ -204,7 +204,7 @@ export function dotField(canvas: HTMLCanvasElement, count: number) {
   }
 
   const wake = () => {
-    if (frame) return;
+    if (frame || !wide) return; // no size yet: the card is showing its text
     last = performance.now();
     frame = requestAnimationFrame(step);
   };
