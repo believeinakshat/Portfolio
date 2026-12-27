@@ -1,0 +1,40 @@
+/* Game Sales on its own page. The frosted card and all that's in it are styled in index.css. */
+body { background: var(--silk) fixed, #162125; }
+main { max-width: 880px; margin: 0 auto; padding: 34px 16px 28px; }
+.games-top { position: absolute; z-index: 5; inset: 0 0 auto; display: flex; justify-content: space-between; padding: 18px clamp(16px, 3vw, 40px); pointer-events: none; }
+.glass { pointer-events: auto; display: grid; place-items: center; width: 64px; height: 64px; padding: 9px; border-radius: 20px; --logo: #b2031a; color: #162125; background: linear-gradient(#fff, #e3ebeee6); box-shadow: inset 0 1px 1px #fff, inset 0 -1.5px 1px #f0984880, 0 8px 20px #16212559; transition: transform 0.15s; }
+.glass:hover { transform: translateY(-2px); }
+.glass:active { background: #e3ebee; box-shadow: inset 2px 3px 8px #16212580; transform: none; }
+.glass svg { width: 100%; height: 100%; }
+.bulb { width: 50px; height: 50px; border-radius: 50%; padding: 12px; }
+/* Big glass letters, with the card resting over their feet. */
+h1 { margin: 0 -40vw -0.2em; text-align: center; font-size: clamp(64px, 13vw, 160px); font-weight: 700; letter-spacing: -0.05em; line-height: 1.05; white-space: nowrap; color: #e3ebee80; background: linear-gradient(#ffffffd9, #ffffff4d); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 1px 0 #ffffff80) drop-shadow(0 6px 14px #16212540); }
+.sales { position: relative; padding: 0; background: none; }
+.sales .pane { border-radius: 34px; padding: 18px 18px 20px; }
+.sales .facts { gap: 14px; margin: 6px 0 12px; }
+.sales .facts li { padding: 9px 18px; font-size: 16px; }
+.sales .dots canvas { height: clamp(340px, 100svh - 540px, 560px); }
+.sales .said { min-height: 0; text-align: center; }
+.sales .found { text-align: center; max-width: none; font-size: 17px; }
+.sales .said p { max-width: none; }
+.sales .ask { font-size: clamp(26px, 3.6vw, 38px); }
+.sales .stories { max-width: 640px; margin-inline: auto; }
+.sales .tools { justify-content: center; }
+.sales .note { max-width: 700px; margin: 12px auto 0; text-align: center; }
+.sales .note:empty { display: none; }
+.sales .find { position: relative; display: flex; gap: 8px; }
+.sales .find input { width: 230px; min-height: 48px; padding: 8px 18px; border: 0; border-radius: 999px; background: #ffffff99; box-shadow: inset 2px 3px 7px #16212540, inset -1px -1px 1px #fff; color: #162125; font: 500 16px 'Manrope', 'Segoe UI', sans-serif; }
+.sales .find input::placeholder { color: #162125b3; opacity: 1; }
+@media (max-width: 600px) {
+  main { padding: 100px 12px 20px; }
+  .sales .pane { border-radius: 28px; padding: 12px; }
+  .sales .facts { gap: 6px; }
+  .sales .facts li { padding: 7px 4px; font-size: 13px; }
+  .sales .stories button { padding: 0; font-size: 13px; }
+  .sales .dots canvas { height: 420px; }
+  .sales .found { font-size: 15px; }
+  .sales .find { width: 100%; }
+  .sales .find input { flex: 1; width: 0; }
+  .sales .find .surprise { flex: none; }
+  .sales .tools > .surprise { width: 100%; }
+}

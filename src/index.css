@@ -214,6 +214,7 @@ button.secret-door, button.secret-door:active { width: min(66%, 46vh); aspect-ra
 .inside .tags { margin-top: 18px; }
 .inside .tags span { background: var(--red-bg); color: var(--red-ink); }
 .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .demo { background: var(--pressed); border-radius: 22px; box-shadow: var(--in); padding: clamp(18px, 2vw, 26px); }
 .note { color: var(--muted); font-size: 15px; margin-top: 14px; }
 .airs-game iframe { display: block; width: 100%; height: 600px; border: 0; border-radius: 22px; background: #020a18; }
@@ -232,13 +233,44 @@ input[type='range']::-webkit-slider-thumb { appearance: none; width: 28px; heigh
 input[type='range']::-moz-range-thumb { width: 26px; height: 26px; border: 1px solid var(--edge); border-radius: 50%; background: radial-gradient(circle, var(--link) 4px, var(--card) 5px); box-shadow: 0 3px 8px #0b0c1a4d; }
 .demo label { font-weight: 600; }
 .ask { font-size: 20px; font-weight: 600; }
-.bars { display: flex; gap: 8px; margin: 18px 0 22px; padding: 0; list-style: none; }
-.bars li { flex: 1; display: grid; align-content: end; justify-items: center; gap: 6px; min-height: 216px; font-size: 14px; line-height: 1.2; white-space: nowrap; }
-.bars span { display: flex; justify-content: center; width: 0; font-weight: 600; }
-.bars span:last-child { min-height: 34px; padding-top: 2px; font-weight: 500; color: var(--muted); text-align: center; }
-.bars .unseen { visibility: hidden; }
-.bars i { width: 100%; max-width: 64px; border-radius: 8px 8px 0 0; background: linear-gradient(var(--logo), color-mix(in srgb, var(--logo) 60%, var(--pressed))); transform-origin: bottom; animation: rise 0.45s ease-out backwards; }
-@keyframes rise { from { transform: scaleY(0); } }
+/* Game Sales: frosted glass over warm silk, in its own five colours. */
+:root { --silk: radial-gradient(70% 46% at 12% 6%, #b2031a, transparent), radial-gradient(50% 40% at 0% 96%, #b2031acc, transparent), radial-gradient(56% 44% at 100% 100%, #162125d9, transparent), linear-gradient(128deg, #162125 6%, #b2031a 24%, #f09848 42%, #e3ebee 54%, #a3aeb3 64%, #f09848 80%, #e3ebee); }
+.sales { padding: 16px; background: var(--silk); color: #162125; box-shadow: none; }
+.sales .pane { border-radius: 26px; padding: 14px 14px 18px; background: linear-gradient(#e3ebeef0, #e3ebeec7 60%, #e3ebeee0); box-shadow: inset 1px 1.5px 1px #fff, inset -1px -1.5px 1px #ffffff99, 0 18px 40px #16212559; }
+.sales .facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 4px 0 10px; padding: 0; list-style: none; animation: arrive 0.5s backwards; }
+.sales .facts li, .sales .stories, .sales .surprise { border: 0; border-radius: 999px; background: linear-gradient(#fff, #f8f6f3); color: #162125; box-shadow: inset 0 1px 1px #fff, inset 0 -1.5px 1px #f0984866, 0 4px 14px #f0984880; }
+.sales .facts li { padding: 6px 11px; font-size: 13px; line-height: 1.3; white-space: nowrap; }
+.sales .facts strong { margin-left: 3px; font-weight: 700; color: #b2031a; }
+.sales .dots { position: relative; border-radius: 20px; overflow: hidden; background: #0b1113; box-shadow: 0 0 0 1.5px #ffffffb3, 0 10px 26px #16212540; }
+.sales .dots canvas { display: block; width: 100%; height: 350px; cursor: grab; touch-action: pan-y; }
+.sales .dots canvas:active { cursor: grabbing; }
+.sales .names { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; pointer-events: none; animation: arrive 0.5s 0.7s backwards; }
+.sales .names li { position: absolute; transform: translate(-50%, -50%); font-size: 14px; line-height: 1.15; text-align: center; white-space: pre; color: #e3ebee; }
+.sales .names .strong { color: #f09848; font-weight: 700; }
+.sales .lost { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; }
+.sales .found { min-height: 26px; margin: 10px 8px 0; font-size: 15px; line-height: 1.7; }
+.sales .found strong { font-weight: 700; color: #b2031a; }
+.sales .said { min-height: 104px; padding: 8px 8px 0; }
+.sales .tools { margin-top: 14px; }
+.sales .ask { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 4px; }
+.sales .note { color: #162125; padding: 0 8px; }
+.sales .stories { position: relative; display: grid; grid-template-columns: repeat(var(--of), 1fr); margin: 0 0 12px; padding: 5px; }
+.sales .stories button { position: relative; min-height: 44px; padding: 0 4px; border: 0; background: none; box-shadow: none; color: #162125; font-size: 15px; white-space: nowrap; }
+.sales .stories button:hover { transform: none; }
+.sales .stories button[aria-pressed='true'] { background: none; box-shadow: none; color: #fff; font-weight: 700; }
+.sales .stories button:active { background: none; box-shadow: none; transform: scale(0.95); }
+/* One side moves before the other, so the red drop stretches as it slides. */
+.sales .stories i { --slot: calc((100% - 10px) / var(--of)); position: absolute; top: 5px; bottom: 5px; left: calc(5px + var(--at) * var(--slot)); right: calc(5px + (var(--of) - 1 - var(--at)) * var(--slot)); border-radius: 999px; background: linear-gradient(#ffffff40, transparent 55%), #b2031a; box-shadow: inset 1px 1.5px 1px #ffffffa6, inset 0 -1.5px 1px #f09848, 0 4px 12px #b2031a73; transition: right 0.28s cubic-bezier(0.3, 0, 0.2, 1), left 0.6s cubic-bezier(0.3, 1.3, 0.5, 1); }
+.sales .stories.back i { transition: left 0.28s cubic-bezier(0.3, 0, 0.2, 1), right 0.6s cubic-bezier(0.3, 1.3, 0.5, 1); }
+.sales .surprise svg { color: #b2031a; }
+.sales .surprise:active { background: #e3ebee; box-shadow: inset 2px 3px 8px #16212566; }
+@media (max-width: 600px) {
+  .sales .dots canvas { height: 420px; }
+  .sales .names li { font-size: 13px; }
+  .sales .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .sales .facts li { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: 7px 2px; font-size: 12px; border-radius: 16px; text-align: center; white-space: normal; }
+  .sales .facts li strong { margin: 0; font-size: 17px; }
+}
 textarea { display: block; width: 100%; margin-top: 8px; padding: 14px 16px; border: 1px solid var(--muted); border-radius: 18px; background: var(--card); box-shadow: inset 2px 3px 7px #0b0c1a26; color: var(--ink); font: 500 18px/1.5 'Manrope', 'Segoe UI', Arial, sans-serif; resize: vertical; }
 .break-it > .row:first-child { margin-bottom: 22px; }
 .break-it h4:focus { outline: none; }
