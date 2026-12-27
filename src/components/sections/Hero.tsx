@@ -1,6 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { ArrowRight, CaretDoubleDown, Pause, Play } from '@phosphor-icons/react';
 import { person, visitors } from '../../data';
+import { SecretDoor } from './SecretDoor';
 
 // Loaded after the text. If it cannot load, the hero falls back to a plain page.
 const Portal = lazy(() => import('../portal/Portal'));
@@ -87,7 +88,7 @@ export default function Hero() {
             <p>Technical Project Manager in Dubai, leading BookMAG, an AI‑powered travel platform, and the team of 8 bringing it to life.</p>
             <button className="cta" onClick={enter}>Step inside<CaretDoubleDown size={18} weight="bold" aria-hidden="true" /></button>
           </div>
-          <div className="portal-spot" />
+          <div className="portal-spot">{!failed && <SecretDoor />}</div>
           {!failed && (
             <button className="motion" onClick={() => setPlaying(!playing)} aria-label={playing ? 'Pause the animation' : 'Play the animation'}>
               {playing ? <Pause size={19} weight="fill" /> : <Play size={19} weight="fill" />}

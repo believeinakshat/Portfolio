@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[22756,["/gola/_next/static/chunks/7a803e3daef3c665.js"],"GlobeScene"]
+3:I[1261,["/gola/_next/static/chunks/083855f50eb39336.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"buildId":"0yp3w4aPiNOZFBC83_Oya","rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/gola/_next/static/chunks/7a803e3daef3c665.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null

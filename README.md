@@ -38,7 +38,16 @@ Vercel publishes every change to `main`.
 | `src/assets/` | Photo and certificate pictures |
 | `src/index.css` | All styles and theme colours |
 | `public/airs/` | A generated copy of the AIRS dashboard. Do not edit it here. |
+| `public/gola/` | A generated copy of Gola. Do not edit it here. |
 | `public/nasdock/` | A generated copy of the Nasdock page, with invented companies. Do not edit it here. |
+
+## Updating Gola
+
+Gola is the 3D globe site behind the easter egg in the opening section. Change it in its own repository, then run this from its folder:
+
+```
+npm run export -- ../Portfolio/public/gola
+```
 
 ## Updating the AIRS page
 
