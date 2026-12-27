@@ -7,7 +7,7 @@ Source for [believeinakshat.vercel.app](https://believeinakshat.vercel.app), an 
 ## Highlights
 
 - **Shader-rendered star and black hole** in the opening section, written in GLSL and drawn with Three.js. It is loaded separately, so the text appears first.
-- **Playable projects:** the AIRS threat game, a Nasdock guessing game, a Nebula scoring demo and AES encryption that runs in the browser.
+- **Playable projects:** the AIRS threat game, a NasDock guessing game, a HealthWise game about lowering health risks, a Nebula scoring demo and AES encryption that runs in the browser.
 - **Certificates** as a moving strip of pictures. Point at one, or tap it, for a closer look.
 - **Drifting particles** behind the whole page, which stretch as you scroll and make way for the pointer. The pause button on the opening screen stops them.
 - **Light and dark themes**, keyboard access, and reduced motion for visitors who ask for it.
@@ -40,7 +40,9 @@ Vercel publishes every change to `main`.
 | `src/index.css` | All styles and theme colours |
 | `public/airs/` | A generated copy of the AIRS dashboard. Do not edit it here. |
 | `public/gola/` | A generated copy of Gola. Do not edit it here. |
-| `public/nasdock/` | A generated copy of the Nasdock page, with invented companies. Do not edit it here. |
+| `public/healthwise/` | A generated copy of HealthWise. Do not edit it here. |
+| `public/logos/` | Logos for Nebula and Axcrypt. The other projects bring their own `icon.svg`. |
+| `public/nasdock/` | A generated copy of the NasDock page, with invented companies. Do not edit it here. |
 
 ## Updating Gola
 
@@ -60,9 +62,17 @@ python -m airs.export ../Portfolio/public/airs
 
 It replays saved results from the [UNSW-NB15 dataset](https://research.unsw.edu.au/projects/unsw-nb15-dataset) by Nour Moustafa and Jill Slay.
 
-## Updating the Nasdock page
+## Updating HealthWise
 
-Change it in the [Nasdock repository](https://github.com/believeinakshat/Nasdock), then run this from its folder:
+Change it in the [healthWise repository](https://github.com/believeinakshat/healthWise), then run this from its folder:
+
+```
+npm run export -- ../Portfolio/public/healthwise
+```
+
+## Updating the NasDock page
+
+Change it in the [NasDock repository](https://github.com/believeinakshat/Nasdock), then run this from its folder:
 
 ```
 python -m nasdock.sample ../Portfolio/public/nasdock
