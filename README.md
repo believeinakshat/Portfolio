@@ -35,6 +35,7 @@ Vercel publishes every change to `main`.
 | `src/data/index.ts` | All jobs, skills, projects and certifications. Most text changes start here. |
 | `src/components/sections/` | One file for each section of the page |
 | `src/components/projects/` | The project drawer, and each project's text (`list.tsx`) |
+| `src/games/` | The Game Sales page. `python scripts/games-data.py data.csv` makes its dots from the original project's data. |
 | `src/made/` | The "How it was made" page. All its text is in `projects.json`, and `npm run made-docs` copies it into each project's own repo. |
 | `src/components/demos/` | The interactive demos inside the project cards |
 | `src/components/portal/` | The star and black hole, with their shaders |
