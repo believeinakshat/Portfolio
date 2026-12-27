@@ -19,7 +19,8 @@ export default function App() {
     const [visit] = performance.getEntriesByType('navigation') as PerformanceNavigationTiming[];
     if (visit && visit.type !== 'navigate') return; // a reload or Back keeps its own place
     const id = window.location.hash.slice(1);
-    if (id) document.getElementById(id)?.scrollIntoView({ behavior: 'instant' });
+    // The drawer opens the right project by itself, so a project link only needs the section.
+    if (id) document.getElementById(id.startsWith('project-') ? 'projects' : id)?.scrollIntoView({ behavior: 'instant' });
   }, []);
 
   const openTicket = useCallback((id: string) => {
