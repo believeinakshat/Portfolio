@@ -7,8 +7,7 @@ import { SecretDoor } from './SecretDoor';
 const Portal = lazy(() => import('../portal/Portal'));
 
 const TRIP_MS = 3200;
-const calm = '(prefers-reduced-motion: reduce)';
-const noTrip = `${calm}, (max-height: 559px)`;
+const noTrip = '(prefers-reduced-motion: reduce), (max-height: 559px)';
 
 /** Scrolls with a slow start and a soft landing. Any input from the visitor takes over at once. */
 function glideTo(top: number, onArrive: () => void) {
@@ -31,9 +30,14 @@ function glideTo(top: number, onArrive: () => void) {
   requestAnimationFrame(step);
 }
 
-export default function Hero() {
+interface Props {
+  /** Runs the opening scene and the particles behind the whole page. */
+  playing: boolean;
+  onPlaying: (playing: boolean) => void;
+}
+
+export default function Hero({ playing, onPlaying }: Props) {
   const [visitor, setVisitor] = useState(visitors[0]);
-  const [playing, setPlaying] = useState(() => !window.matchMedia(calm).matches);
   const [travel, setTravel] = useState(() => !window.matchMedia(noTrip).matches);
   const [failed, setFailed] = useState(false);
   const track = useRef<HTMLElement>(null);
@@ -89,11 +93,9 @@ export default function Hero() {
             <button className="cta" onClick={enter}>Step inside<CaretDoubleDown size={18} weight="bold" aria-hidden="true" /></button>
           </div>
           <div className="portal-spot">{!failed && <SecretDoor />}</div>
-          {!failed && (
-            <button className="motion" onClick={() => setPlaying(!playing)} aria-label={playing ? 'Pause the animation' : 'Play the animation'}>
-              {playing ? <Pause size={19} weight="fill" /> : <Play size={19} weight="fill" />}
-            </button>
-          )}
+          <button className="motion" onClick={() => onPlaying(!playing)} aria-label={playing ? 'Pause the animation' : 'Play the animation'}>
+            {playing ? <Pause size={19} weight="fill" /> : <Play size={19} weight="fill" />}
+          </button>
         </div>
         <div className="arrival" ref={arrival}>
           <div className="wrap">

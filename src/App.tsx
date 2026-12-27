@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import About from './components/sections/About';
+import Particles from './components/effects/Particles';
 import Contact from './components/sections/Contact';
 import Credentials from './components/sections/Credentials';
 import Delivery from './components/sections/Delivery';
@@ -11,6 +12,7 @@ import Skills from './components/sections/Skills';
 
 export default function App() {
   const [job, setJob] = useState('bookmag');
+  const [playing, setPlaying] = useState(() => !window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
   // The browser looks for the linked section before React has drawn it, so go there once it exists.
   useEffect(() => {
@@ -28,19 +30,20 @@ export default function App() {
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
+      <Particles playing={playing} />
       <Header />
       <main id="main">
-        <Hero />
+        <Hero playing={playing} onPlaying={setPlaying} />
         <div className="sheet">
           <Journey selected={job} onSelect={setJob} />
-          <Delivery />
+          <Delivery playing={playing} />
           <Projects />
           <Skills onShow={openTicket} />
           <Credentials />
           <About />
         </div>
       </main>
-      <Contact />
+      <Contact playing={playing} />
     </>
   );
 }

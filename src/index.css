@@ -4,6 +4,7 @@
   color-scheme: light;
   --page: #edf2f4;
   --card: #f6f9fa;
+  --card-glass: #f6f9fabf;
   --pressed: #dde4e9;
   --ink: #2b2d42;
   --muted: #565f75;
@@ -23,6 +24,7 @@
   color-scheme: dark;
   --page: #1b1c2b;
   --card: #272940;
+  --card-glass: #272940bf;
   --pressed: #141521;
   --ink: #edf2f4;
   --muted: #b3bccb;
@@ -91,12 +93,21 @@ button:disabled { box-shadow: none; opacity: 0.45; cursor: default; background: 
 .brand { position: fixed; z-index: 20; top: 10px; left: max(16px, (100vw - 1240px) / 2); width: 68px; height: 68px; padding: 8px; border-radius: 18px; border: 1px solid var(--edge); background: var(--card); color: var(--ink); box-shadow: 0 6px 18px #0b0c1a38; }
 .theme { position: fixed; z-index: 20; top: 18px; right: max(16px, (100vw - 1240px) / 2); width: 48px; height: 48px; padding: 0; box-shadow: 0 6px 18px #0b0c1a38; }
 
+/* Drifting dots behind the page. Cards let a little of them through. */
+.particles { position: fixed; z-index: -1; top: 0; left: 0; width: 100%; height: 100vh; height: 100lvh; pointer-events: none; }
+.particles.in-panel { position: absolute; inset: 0; height: 100%; border-radius: inherit; }
+.starry { position: relative; isolation: isolate; }
+
 .hero { background: var(--page); }
+.hero.travels { background: none; }
 .hero.travels { height: 330vh; height: 330svh; }
 .portal { position: relative; background: var(--space); color: var(--ink); overflow: hidden; transition: color 0.45s, background 0.45s; }
 .travels .portal { position: sticky; top: 0; height: 100vh; height: 100svh; }
-.portal > canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.2s ease; }
-.portal.lit > canvas { opacity: 1; }
+.portal > canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
+/* Once the page colour has filled the scene it steps aside, and the page's own dots take over. */
+.portal.lit > canvas { opacity: calc((0.98 - var(--trip, 0)) * 10); animation: lit 1.2s ease; }
+.travels .portal.lit { background: none; }
+@keyframes lit { from { opacity: 0; } }
 .intro-side { position: relative; min-height: 100vh; min-height: 100svh; padding-block: 96px 64px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 28px 40px; align-items: center; }
 .travels .intro-side { height: 100%; opacity: calc(1 - var(--trip, 0) * 4.5); transform: translateX(calc(var(--trip, 0) * -140px)) scale(calc(1 + var(--trip, 0) * 0.5)); transform-origin: 0 50%; }
 .hero h1 { font-size: clamp(34px, 4.7vw, 60px); line-height: 1.12; letter-spacing: -0.03em; word-spacing: 0.05em; margin: 8px 0 20px; }
@@ -116,7 +127,7 @@ button.secret-door, button.secret-door:active { width: min(66%, 46vh); aspect-ra
 .arrival .row { justify-content: center; margin: 30px 0 34px; }
 .arrival p { font-size: 21px; max-width: 60ch; text-wrap: balance; margin-bottom: 22px; }
 
-.sheet { position: relative; background: var(--page); padding: clamp(48px, 6vw, 80px) 0; display: grid; gap: clamp(64px, 8vw, 112px); }
+.sheet { position: relative; padding: clamp(48px, 6vw, 80px) 0; display: grid; gap: clamp(64px, 8vw, 112px); }
 .head { display: flex; justify-content: space-between; align-items: end; gap: 20px; }
 .head .row { flex: none; flex-wrap: nowrap; }
 .intro { color: var(--muted); margin-top: 6px; }
@@ -135,7 +146,7 @@ button.secret-door, button.secret-door:active { width: min(66%, 46vh); aspect-ra
 .dot { width: 22px; height: 22px; margin: 9px 0 17px; border-radius: 50%; background: var(--card); border: 5px solid var(--cell); }
 .track button:hover .dot { background: #ef233c; }
 
-.ticket { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 280px; margin-top: 12px; background: var(--card); border: 1px solid var(--edge); border-radius: 28px; box-shadow: var(--up); animation: arrive 0.35s ease; }
+.ticket { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 280px; margin-top: 12px; background: var(--card-glass); border: 1px solid var(--edge); border-radius: 28px; box-shadow: var(--up); animation: arrive 0.35s ease; }
 .ticket > * { padding: clamp(22px, 3vw, 36px); }
 .ticket > div { min-height: 270px; }
 .ticket h3 { font-size: clamp(24px, 2.6vw, 32px); }
@@ -162,7 +173,7 @@ button.secret-door, button.secret-door:active { width: min(66%, 46vh); aspect-ra
 .stage .cta { flex: none; }
 .lead { font-size: clamp(20px, 2.2vw, 27px); line-height: 1.35; margin-bottom: 14px; }
 
-.card { background: var(--card); border: 1px solid var(--edge); border-radius: 28px; box-shadow: var(--up); padding: clamp(22px, 2.8vw, 36px); }
+.card { background: var(--card-glass); border: 1px solid var(--edge); border-radius: 28px; box-shadow: var(--up); padding: clamp(22px, 2.8vw, 36px); }
 .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 28px; }
 .projects .wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 28px 56px; align-items: center; }
 .projects h3 { font-size: 26px; margin-bottom: 12px; }
