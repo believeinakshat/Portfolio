@@ -9,6 +9,7 @@ Source for [believeinakshat.vercel.app](https://believeinakshat.vercel.app), an 
 - **Shader-rendered star and black hole** in the opening section, written in GLSL and drawn with Three.js. It is loaded separately, so the text appears first.
 - **Playable projects:** the AIRS threat game, a Nasdock guessing game, a Nebula scoring demo and AES encryption that runs in the browser.
 - **Certificates** as a moving strip of pictures. Point at one, or tap it, for a closer look.
+- **Drifting particles** behind the whole page, which stretch as you scroll and make way for the pointer. The pause button on the opening screen stops them.
 - **Light and dark themes**, keyboard access, and reduced motion for visitors who ask for it.
 
 ## Run it
