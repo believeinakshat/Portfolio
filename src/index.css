@@ -176,7 +176,14 @@ button.secret-door, button.secret-door:active { width: min(66%, 46vh); aspect-ra
 .card { background: var(--card-glass); border: 1px solid var(--edge); border-radius: 28px; box-shadow: var(--up); padding: clamp(22px, 2.8vw, 36px); }
 .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 28px; }
 .projects .wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 28px 56px; align-items: center; }
+.project-text { align-self: stretch; display: flex; flex-direction: column; gap: 24px; }
+.project-text > div { margin-block: auto; }
+.logo-button { flex: none; align-self: flex-start; display: grid; place-items: center; width: 72px; height: 72px; border: 1px solid var(--edge); border-radius: 22px; background: var(--card); box-shadow: var(--up); transition: box-shadow 0.15s, background 0.15s, transform 0.15s; }
+.logo-button:hover { transform: translateY(-2px); }
+.logo-button:active { background: var(--pressed); box-shadow: var(--in); transform: none; }
+.logo-button img { width: 52px; height: 52px; }
 .projects h3 { font-size: 26px; margin-bottom: 12px; }
+.projects .full-name { margin: -8px 0 12px; font-weight: 600; }
 .projects .tags { margin-top: 18px; }
 .projects .tags span { background: var(--red-bg); color: var(--red-ink); }
 .links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 16px; }
@@ -185,6 +192,7 @@ button.secret-door, button.secret-door:active { width: min(66%, 46vh); aspect-ra
 .note { color: var(--muted); font-size: 15px; margin-top: 14px; }
 .airs-game iframe { display: block; width: 100%; height: 600px; border: 0; border-radius: 22px; background: #020a18; }
 .nasdock-game iframe { display: block; width: 100%; height: 660px; border: 0; border-radius: 22px; background: var(--pressed); }
+.healthwise-game iframe { display: block; width: 100%; height: 600px; border: 0; border-radius: 22px; background: var(--pressed); }
 .score { font-size: 18px; }
 .score output { font-size: 56px; font-weight: 700; line-height: 1; margin-right: 8px; color: var(--link); font-variant-numeric: tabular-nums; }
 .sliders { margin-top: 14px; }
@@ -275,12 +283,16 @@ textarea.locked { background: #2b2d42; color: #edf2f4; overflow-wrap: anywhere; 
   .evidence { position: static; }
   .contact { padding-bottom: 130px; }
 }
+@media (min-width: 861px) and (max-width: 1120px) {
+  .healthwise-game iframe { height: 700px; }
+}
 @media (max-width: 640px) {
   .blue { border-radius: 28px; }
-  .airs-game, .nasdock-game { margin-inline: -14px; }
+  .airs-game, .nasdock-game, .healthwise-game { margin-inline: -14px; }
   .airs-game iframe { height: 610px; }
   .nasdock-game iframe { height: 700px; }
-  .airs-game .note, .nasdock-game .note { margin-inline: 14px; }
+  .healthwise-game iframe { height: 840px; }
+  .airs-game .note, .nasdock-game .note, .healthwise-game .note { margin-inline: 14px; }
   .stages { gap: 6px; }
   .stages button { font-size: 0; min-height: 44px; }
   .stages [aria-selected='true'] { font-size: 17px; overflow: visible; white-space: nowrap; }
