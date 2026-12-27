@@ -1,0 +1,2 @@
+:HL["/gola/_next/static/chunks/a199f41bb10f21fc.css","style"]
+0:{"buildId":"0yp3w4aPiNOZFBC83_Oya","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"/_not-found","paramType":null,"paramKey":"/_not-found","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
