@@ -60,7 +60,7 @@ export const projects: Project[] = [
     id: 'axcrypt', name: 'AxCrypt', logo: '/logos/axcrypt.svg',
     text: (
       <div className="project-text">
-        <LogoLink src="/logos/axcrypt.svg" href="#break-it" label="Try AxCrypt" />
+        <LogoLink src="/logos/axcrypt.svg" href="https://github.com/YatharthChamoli/AxCrypt" label="View the original AxCrypt code" />
         <div>
           <h3>AxCrypt</h3>
           <p className="full-name">Team project, two people</p>
