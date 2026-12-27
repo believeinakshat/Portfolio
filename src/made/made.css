@@ -1,0 +1,73 @@
+/* The "How it was made" page, in the same soft glass as the rest of the site. */
+.made { padding-block: 26px 90px; outline: 0; }
+.made h1 { margin: 0; font-size: clamp(34px, 4.4vw, 52px); line-height: 1.1; }
+.made h2 { margin-bottom: 20px; }
+.made article { animation: made-in 0.4s ease-out; }
+@keyframes made-in { from { opacity: 0; transform: translateY(12px); } }
+.made article > section { margin-top: clamp(44px, 5vw, 68px); }
+.made-kicker { margin: 0 0 30px 94px; min-height: 40px; display: flex; align-items: center; font-weight: 700; font-size: 20px; }
+
+.made-tabs { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 30px; }
+.made-tabs a { flex: none; display: inline-flex; align-items: center; gap: 9px; min-height: 46px; padding: 8px 18px 8px 12px; border: 1px solid var(--edge); border-radius: 999px; background: var(--card); box-shadow: var(--up); color: var(--ink); font-size: 16px; text-decoration: none; transition: box-shadow 0.15s, background 0.15s, color 0.15s, transform 0.15s; }
+.made-tabs a:active, .made-tabs a[aria-current] { background: var(--pressed); color: var(--link); box-shadow: var(--in); }
+.made-tabs img, .made-top img { border-radius: 24%; }
+
+.made-top { display: grid; grid-template-columns: auto minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px 32px; align-items: center; }
+.made-top .quip { margin-top: 10px; }
+.made-top dl { display: grid; gap: 12px; border-left: 1px solid var(--edge); padding-left: 32px; }
+.made dt { color: var(--muted); font-size: 15px; }
+.made dd { font-weight: 600; }
+
+.made-idea { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr); gap: 16px 48px; }
+.made-idea p { font-size: clamp(19px, 1.8vw, 23px); line-height: 1.5; }
+.made-idea p + p { margin-top: 14px; }
+
+.steps { margin: 0; list-style: none; counter-reset: step; }
+.steps li { position: relative; display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 20px; padding-bottom: 28px; counter-increment: step; }
+.steps li:last-child { padding-bottom: 0; }
+.steps li::before { content: counter(step); display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--card); border: 1px solid var(--edge); box-shadow: var(--up); color: var(--link); font-weight: 700; z-index: 1; }
+.steps li:not(:last-child)::after { content: ''; position: absolute; left: 22px; top: 46px; bottom: 0; width: 2px; background: var(--edge); }
+.steps h3 { margin: 10px 0 6px; font-size: 20px; }
+
+.dropped { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 20px; }
+.dropped li { padding: 22px 24px; border-radius: 22px; background: var(--pressed); box-shadow: var(--in); }
+.dropped h3 { margin-bottom: 8px; font-size: 19px; }
+
+.swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); gap: 24px 18px; }
+.swatch { display: grid; align-content: start; }
+.swatch button { min-height: 92px; margin-bottom: 12px; border-radius: 22px; background: var(--colour); color: var(--on); font-variant-numeric: tabular-nums; }
+.swatch button:active { background: var(--colour); color: var(--on); box-shadow: inset 4px 4px 9px #00000059, inset -3px -3px 8px #ffffff40; }
+.made-look { margin-top: 24px; }
+
+.made-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.toolbox { display: grid; gap: 18px; }
+.toolbox dt { margin-bottom: 8px; }
+.made-end { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; margin-top: clamp(48px, 6vw, 76px); }
+.made-end a { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 20px; border: 1px solid var(--edge); border-radius: 999px; background: var(--card); box-shadow: var(--up); color: var(--ink); text-decoration: none; transition: box-shadow 0.15s, background 0.15s, transform 0.15s; }
+.made-end a:active { background: var(--pressed); color: var(--link); box-shadow: var(--in); }
+.made-end .made-next { gap: 16px; padding: 14px 24px 14px 14px; border-radius: 26px; }
+.made-next img { border-radius: 24%; }
+.made-next span { display: grid; line-height: 1.35; }
+.made-next svg { color: var(--link); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.dots { display: grid; gap: 10px; padding-left: 1.2em; list-style: disc; }
+.dots li::marker { color: var(--link); }
+
+@media (hover: hover) { .made-tabs a:not([aria-current]):hover, .made-end a:not(:active):hover { transform: translateY(-2px); } }
+@media (max-width: 860px) {
+  .made { padding-bottom: 60px; }
+  .made-kicker { margin: 0 64px 24px 74px; font-size: 18px; }
+  .made-tabs { flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding: 10px 20px 18px; margin-bottom: 8px; scrollbar-width: none; }
+  .made-top { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
+  .made-top > img { width: 60px; height: 60px; }
+  .made-top dl { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; border-left: 0; border-top: 1px solid var(--edge); padding: 20px 0 0; }
+  .made-end { flex-direction: column-reverse; align-items: stretch; }
+  .made-end a { justify-content: center; }
+  .made-end .made-next { justify-content: space-between; }
+  .made-idea, .made-pair { grid-template-columns: minmax(0, 1fr); }
+  .made-top .links { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .swatches { grid-template-columns: 1fr 1fr; }
+  .steps li { gap: 14px; }
+}

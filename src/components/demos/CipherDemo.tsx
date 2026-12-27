@@ -34,7 +34,7 @@ export default function CipherDemo() {
   };
 
   return (
-    <div className="demo">
+    <div>
       <label htmlFor="cipher-text">{locked ? 'Locked message' : 'Your message'}</label>
       <textarea
         id="cipher-text"
@@ -47,8 +47,7 @@ export default function CipherDemo() {
         onChange={(event) => { setText(event.target.value); setError(''); }}
       />
       <p id="cipher-error" className="error" aria-live="polite">{error}</p>
-      <button onClick={locked ? unlock : lock}>{locked ? <LockKeyOpen size={21} weight="duotone" /> : <LockKey size={21} weight="duotone" />}{locked ? 'Unlock message' : 'Lock message'}</button>
-      <p className="note">Real AES encryption, running in your browser. Nothing is sent anywhere. This is a web demo of the idea, not the original Python app.</p>
+      <button className={locked ? 'opens' : 'locks'} onClick={locked ? unlock : lock}>{locked ? <LockKeyOpen size={21} weight="duotone" /> : <LockKey size={21} weight="duotone" />}{locked ? 'Unlock message' : 'Lock message'}</button>
     </div>
   );
 }

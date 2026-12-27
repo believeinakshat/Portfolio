@@ -1,31 +1,79 @@
 import type { ReactNode } from 'react';
 import { paperUrl } from '../../data';
 import AirsGame from '../demos/AirsGame';
-import CipherDemo from '../demos/CipherDemo';
+import BreakIt from '../demos/BreakIt';
+import GolaGlobe from '../demos/GolaGlobe';
 import HealthWiseGame from '../demos/HealthWiseGame';
 import NasdockGame from '../demos/NasdockGame';
+import SalesChart from '../demos/SalesChart';
 import ScoreDemo from '../demos/ScoreDemo';
+import { HowMade } from './HowMade';
 import { LogoLink } from './LogoLink';
 
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 
 export interface Project { id: string; name: string; logo: string; text: ReactNode; demo: ReactNode }
 
-/** The cards in the drawer, back to front: oldest at the back, newest at the front, by the month each was finished. `demo` is the game or demo beside the text. */
+/** The cards in the drawer, back to front: Gola at the very back, then oldest to newest by the month each was finished. `demo` is the game or demo beside the text. */
 export const projects: Project[] = [
   {
-    id: 'axcrypt', name: 'Axcrypt', logo: '/logos/axcrypt.svg',
+    id: 'gola', name: 'Gola', logo: '/gola/icon.svg',
     text: (
       <div className="project-text">
-        <LogoLink src="/logos/axcrypt.svg" href="#cipher-text" label="Try Axcrypt" />
+        <LogoLink src="/gola/icon.svg" href="/gola/index.html" label="Open Gola" />
         <div>
-          <h3>Axcrypt</h3>
-          <p className="quip">Tell it a secret. It won't repeat it.</p>
-          <p>Python application for encrypting and decrypting data using AES. Developed in a team of two.</p>
+          <h3>Gola</h3>
+          <p className="quip">Go on, give it a spin.</p>
+          <p>Glowing globes you can fly through, and the real Moon, Earth, Mars and Sun. The Solar System is at its true sizes and distances, with positions that match NASA's.</p>
+          <p className="tags"><span>Next.js</span><span>TypeScript</span><span>React Three Fiber</span><span>GLSL</span></p>
+          <p className="links">
+            <a href="/gola/index.html">Open Gola</a>
+            <HowMade id="gola" />
+          </p>
         </div>
       </div>
     ),
-    demo: <CipherDemo />,
+    demo: <GolaGlobe />,
+  },
+  {
+    id: 'games', name: 'Game Sales', logo: '/logos/games.svg',
+    text: (
+      <div className="project-text">
+        <LogoLink src="/logos/games.svg" href="/made/index.html#games" label="How Video Game Sales Analysis was made" />
+        <div>
+          <h3>Video Game Sales Analysis</h3>
+          <p className="full-name">Team project, three people</p>
+          <p className="quip">What sells, where, and when.</p>
+          <p>Exploratory analysis of 16,598 video games by trend, region and genre, with a Tableau dashboard.</p>
+          <p className="tags"><span>Python</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span></p>
+          <p className="links">
+            <a href="https://github.com/YatharthChamoli/Video-Game-Sales-Analysis" {...external}>View the original code</a>
+            <HowMade id="games" />
+          </p>
+        </div>
+      </div>
+    ),
+    demo: <SalesChart />,
+  },
+  {
+    id: 'axcrypt', name: 'AxCrypt', logo: '/logos/axcrypt.svg',
+    text: (
+      <div className="project-text">
+        <LogoLink src="/logos/axcrypt.svg" href="#break-it" label="Try AxCrypt" />
+        <div>
+          <h3>AxCrypt</h3>
+          <p className="full-name">Team project, two people</p>
+          <p className="quip">Three locks. Bet you can't open them all.</p>
+          <p>A small desktop app that scrambles a message behind a password and brings it back. The 2024 original used simple Base64 encoding, and one password for everyone. So here's a game about why that isn't enough.</p>
+          <p className="tags"><span>Python</span><span>Tkinter</span><span>AES in the game</span></p>
+          <p className="links">
+            <a href="https://github.com/YatharthChamoli/AxCrypt" {...external}>View the original code</a>
+            <HowMade id="axcrypt" />
+          </p>
+        </div>
+      </div>
+    ),
+    demo: <BreakIt />,
   },
   {
     id: 'nasdock', name: 'NasDock', logo: '/nasdock/icon.svg',
@@ -40,6 +88,7 @@ export const projects: Project[] = [
           <p className="links">
             <a href="/nasdock/index.html">Open the full page</a>
             <a href="https://github.com/believeinakshat/Nasdock" {...external}>View NasDock code</a>
+            <HowMade id="nasdock" />
           </p>
         </div>
       </div>
@@ -59,6 +108,7 @@ export const projects: Project[] = [
           <p className="links">
             <a href="/healthwise/index.html">Check your own risk</a>
             <a href="https://github.com/believeinakshat/healthWise" {...external}>View HealthWise code</a>
+            <HowMade id="healthwise" />
           </p>
         </div>
       </div>
@@ -79,6 +129,7 @@ export const projects: Project[] = [
             <a href="/airs/index.html">Open the full dashboard</a>
             <a href={paperUrl} {...external}>Read the paper</a>
             <a href="https://github.com/believeinakshat/AIRS" {...external}>View AIRS code</a>
+            <HowMade id="airs" />
           </p>
         </div>
       </div>
@@ -95,7 +146,10 @@ export const projects: Project[] = [
           <p className="quip">Slide your way to top salesperson.</p>
           <p>Sales analytics dashboard for real estate teams. It converts each agent's daily activity into a weighted score that drives the leaderboard, badges and charts.</p>
           <p className="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Recharts</span></p>
-          <p className="links"><a href="https://github.com/believeinakshat/Nebula" {...external}>View Nebula code</a></p>
+          <p className="links">
+            <a href="https://github.com/believeinakshat/Nebula" {...external}>View Nebula code</a>
+            <HowMade id="nebula" />
+          </p>
         </div>
       </div>
     ),
