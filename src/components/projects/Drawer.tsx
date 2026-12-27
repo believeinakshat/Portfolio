@@ -2,8 +2,8 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { CaretDown, FolderOpen, FolderSimple } from '@phosphor-icons/react';
 import { projects } from './list';
 
-/** Which of the three button places each card uses. Neighbours differ, so every button stays readable. */
-const places = [0, 1, 2, 1, 0];
+/** Which of the three button places a card uses: across and back again. Neighbours differ, so every button stays readable. */
+const placeOf = (index: number) => [0, 1, 2, 1][index % 4];
 
 /** The project named in the address, such as #project-airs, or -1. */
 const inAddress = () => projects.findIndex((project) => window.location.hash === `#project-${project.id}`);
@@ -70,7 +70,7 @@ export function Drawer() {
         {projects.map((project, index) => {
           const open = index === front;
           return (
-            <li key={project.id} className={open ? 'folder open' : 'folder'} style={{ '--n': index, '--place': places[index], '--down': front >= 0 && index > front ? 1 : 0 } as React.CSSProperties}>
+            <li key={project.id} className={open ? 'folder open' : 'folder'} style={{ '--n': index, '--place': placeOf(index), '--down': front >= 0 && index > front ? 1 : 0 } as React.CSSProperties}>
               <button className="tab" onClick={() => press(index)} aria-expanded={open} aria-controls={`project-card-${project.id}`}>
                 <img src={project.logo} alt="" width="24" height="24" />{project.name}
               </button>

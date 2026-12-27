@@ -4,10 +4,12 @@
 
 Source for [believeinakshat.vercel.app](https://believeinakshat.vercel.app), an interactive single-page portfolio built with React 18, TypeScript, Vite and Three.js.
 
+The idea, the steps, the colours and the tools: [how it was made](docs/how-it-was-made.md).
+
 ## Highlights
 
 - **Shader-rendered star and black hole** in the opening section, written in GLSL and drawn with Three.js. It is loaded separately, so the text appears first.
-- **Playable projects:** the AIRS threat game, a NasDock guessing game, a HealthWise game about lowering health risks, a Nebula scoring demo and AES encryption that runs in the browser.
+- **Playable projects:** the AIRS threat game, a NasDock guessing game, a HealthWise game about lowering health risks, a Nebula scoring demo, an AxCrypt game about breaking locks, real game sales charts and a small Gola you can spin.
 - **Certificates** as a moving strip of pictures. Point at one, or tap it, for a closer look.
 - **Drifting particles** behind the whole page, which stretch as you scroll and make way for the pointer. The pause button on the opening screen stops them.
 - **Light and dark themes**, keyboard access, and reduced motion for visitors who ask for it.
@@ -33,6 +35,7 @@ Vercel publishes every change to `main`.
 | `src/data/index.ts` | All jobs, skills, projects and certifications. Most text changes start here. |
 | `src/components/sections/` | One file for each section of the page |
 | `src/components/projects/` | The project drawer, and each project's text (`list.tsx`) |
+| `src/made/` | The "How it was made" page. All its text is in `projects.json`, and `npm run made-docs` copies it into each project's own repo. |
 | `src/components/demos/` | The interactive demos inside the project cards |
 | `src/components/portal/` | The star and black hole, with their shaders |
 | `src/components/layout/` | Header and logo |
@@ -42,7 +45,7 @@ Vercel publishes every change to `main`.
 | `public/airs/` | A generated copy of the AIRS dashboard. Do not edit it here. |
 | `public/gola/` | A generated copy of Gola. Do not edit it here. |
 | `public/healthwise/` | A generated copy of HealthWise. Do not edit it here. |
-| `public/logos/` | Logos for Nebula and Axcrypt. The other projects bring their own `icon.svg`. |
+| `public/logos/` | Logos for Nebula, AxCrypt and Game Sales. The other projects bring their own `icon.svg`. |
 | `public/nasdock/` | A generated copy of the NasDock page, with invented companies. Do not edit it here. |
 
 ## Updating Gola
