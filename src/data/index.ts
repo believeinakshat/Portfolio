@@ -118,7 +118,7 @@ export const experiences: Experience[] = [
 export const places: Record<string, { name: string; note: string; href: string; action: string }> = {
   airs: { name: 'Automated Incident Response System', note: 'Project and published research', href: '#project-airs', action: 'See the project' },
   nebula: { name: 'Nebula', note: 'Sales analytics dashboard', href: '#project-nebula', action: 'See the project' },
-  healthwise: { name: 'HealthWise', note: 'Health information web application', href: '#more-projects', action: 'See the project' },
+  healthwise: { name: 'HealthWise', note: 'Health risk checks', href: '#project-healthwise', action: 'See the project' },
   credentials: { name: 'Google Cloud skill badges', note: 'Earned in 2025', href: '#credentials', action: 'See certifications' },
 };
 
@@ -147,7 +147,6 @@ export const scoreWeights = [
 ];
 
 export const moreProjects = [
-  { name: 'HealthWise', text: 'Health information web application with a responsive interface.', tags: 'Next.js, TypeScript, Tailwind CSS', href: 'https://github.com/believeinakshat/healthWise' },
   { name: 'Video Game Sales Analysis', text: 'Exploratory analysis of sales by trend, region and genre. Developed in a team of three.', tags: 'Python, NumPy, Pandas, Matplotlib' },
 ];
 
