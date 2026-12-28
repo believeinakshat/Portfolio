@@ -117,7 +117,7 @@ export const experiences: Experience[] = [
 /** Where a skill was used outside a job. */
 export const places: Record<string, { name: string; note: string; href: string; action: string }> = {
   airs: { name: 'Automated Incident Response System', note: 'Project and published research', href: '#project-airs', action: 'See the project' },
-  nebula: { name: 'Nebula', note: 'Sales analytics dashboard', href: '#project-nebula', action: 'See the project' },
+  sila: { name: 'Sila', note: 'CRM for any business', href: '#project-sila', action: 'See the project' },
   healthwise: { name: 'HealthWise', note: 'Health risk checks', href: '#project-healthwise', action: 'See the project' },
   nasdock: { name: 'NasDock', note: 'Stock range estimates', href: '#project-nasdock', action: 'See the project' },
   gola: { name: 'Gola', note: 'Interactive 3D globes', href: '#project-gola', action: 'See the project' },
@@ -141,16 +141,6 @@ export const stages = [
   { name: 'Delivery', text: 'Turn requirements into designs, review the web and mobile experience, and help decide what gets built first.', output: 'In progress' },
 ];
 
-/** Scoring weights used by Nebula (lib/scoring.ts). */
-export const scoreWeights = [
-  { id: 'calls', name: 'Calls', weight: 3, start: 18, max: 60 },
-  { id: 'leads', name: 'Leads', weight: 1, start: 12, max: 40 },
-  { id: 'prospects', name: 'Prospects', weight: 3, start: 6, max: 30 },
-  { id: 'rsvp', name: 'RSVPs', weight: 10, start: 3, max: 15 },
-  { id: 'meetings', name: 'Meetings', weight: 15, start: 2, max: 10 },
-  { id: 'sales', name: 'Sales', weight: 20, start: 1, max: 10 },
-];
-
 const P = 'Product and leadership';
 const D = 'Architecture and development';
 const A = 'AI and data';
@@ -165,18 +155,18 @@ export const skills: Skill[] = [
   { name: 'Software Architecture', group: D, where: ['bookmag'] },
   { name: 'Database Design', group: D, where: ['bookmag'] },
   { name: 'SaaS Development', group: D, where: ['bookmag'] },
-  { name: 'Next.js', group: D, where: ['healthwise', 'nebula', 'gola'] },
-  { name: 'TypeScript', group: D, where: ['healthwise', 'nebula', 'gola', 'portfolio'] },
-  { name: 'React', group: D, where: ['healthwise', 'nebula', 'gola', 'portfolio'] },
+  { name: 'Next.js', group: D, where: ['healthwise', 'sila', 'gola'] },
+  { name: 'TypeScript', group: D, where: ['healthwise', 'sila', 'gola', 'portfolio'] },
+  { name: 'React', group: D, where: ['healthwise', 'sila', 'gola', 'portfolio'] },
   { name: 'Three.js', group: D, where: ['gola', 'portfolio'] },
-  { name: 'Tailwind CSS', group: D, where: ['healthwise', 'nebula', 'gola'] },
+  { name: 'Tailwind CSS', group: D, where: ['healthwise', 'gola'] },
   { name: 'Git and GitHub', group: D, where: ['healthwise'] },
-  { name: 'User Interface Design', group: D, where: ['healthwise', 'nasdock', 'gola', 'portfolio'] },
+  { name: 'User Interface Design', group: D, where: ['sila', 'healthwise', 'nasdock', 'gola', 'portfolio'] },
   { name: 'Python', group: A, where: ['cosmic', 'techgyan', 'wonderland', 'airs', 'nasdock', 'axcrypt', 'games'] },
   { name: 'Machine Learning', group: A, where: ['airs', 'nasdock'] },
   { name: 'Keras', group: A, where: ['nasdock'] },
   { name: 'Data Analysis', group: A, where: ['cosmic', 'wonderland', 'nasdock', 'games'] },
-  { name: 'Data Visualisation', group: A, where: ['games', 'nebula', 'nasdock'] },
+  { name: 'Data Visualisation', group: A, where: ['games', 'sila', 'nasdock'] },
   { name: 'Automation', group: A, where: ['airs', 'dmag'] },
   { name: 'Cybersecurity', group: A, where: ['airs'] },
   { name: 'Generative AI', group: A, where: ['credentials'] },

@@ -29,27 +29,34 @@
     "credits": []
   },
   {
-    "id": "nebula", "name": "Nebula", "logo": "/logos/nebula.svg", "folder": null,
-    "line": "Every call counts. Literally.",
-    "open": {"label": "Try the scoring", "href": "/#project-nebula"},
-    "code": "https://github.com/believeinakshat/Nebula",
-    "facts": [["Made", "March 2026"], ["Design language", "Dark glass"], ["Made by", "Akshat Sharma"]],
+    "id": "sila", "name": "Sila", "full": "صلة, Arabic for connection", "logo": "/sila/icon.svg", "folder": "../Sila",
+    "line": "It remembers who you forgot to call.",
+    "open": {"label": "Open Sila", "href": "/sila/index.html"},
+    "code": "https://github.com/believeinakshat/Sila",
+    "facts": [["First version", "March 2026"], ["Rebuilt", "December 2026"], ["Design language", "Claymorphism"], ["Made by", "Akshat Sharma"]],
     "idea": [
-      "In real estate, a sale can take a long time. Everyone notices the sale. The calls and meetings behind it are easy to miss.",
-      "Nebula gives them all points, so the leaderboard can reward the work and not only the closing."
+      "It's easy to lose a customer because nobody called them back. Not on purpose. The day was busy and the name was in somebody's notebook.",
+      "So Sila keeps the list. If you sell, it tells you who to call and why. If you run the team, it shows who is being forgotten while there's still time to call."
     ],
     "steps": [
-      ["Put a number on effort", "A lead is worth 1 point, a call or prospect 3, an RSVP 10, a meeting 15 and a sale 20."],
-      ["Made it a little competitive", "A leaderboard, badges and streaks, plus a conversion funnel and charts over time. All from that one score."],
-      ["Kept the spreadsheet people happy", "Results can be saved to Excel or CSV."]
+      ["Started as a scoreboard", "The first version was called Nebula. It gave estate agents points for calls and meetings. Fun, but points don't call anyone back."],
+      ["Threw it out and asked a better question", "Not \"who worked hardest?\" but \"who is waiting for us?\" That became one list for the day, with the next thing always on top."],
+      ["Made every suggestion explain itself", "When a product fits a customer, you see what fits, what doesn't and what nobody has asked yet."],
+      ["Gave everyone their own view", "Salespeople see their own customers. Admins see the company and decide who can do what. The platform team sees totals, never a customer's name."],
+      ["Added accounts and AI scores", "Real logins, with the access rules inside the database. Claude can score each customer and say why. Both are built and tested on my laptop, but not switched on here yet."],
+      ["Opened the door to everyone", "It only spoke real estate. Now each company picks its type, and Sila changes its words and its matching to suit."]
     ],
-    "dropped": [],
-    "skills": ["Real estate sales", "Data visualisation", "Dashboard design"],
-    "tools": [["Built with", ["Next.js", "React", "TypeScript", "Tailwind CSS"]], ["Charts and motion", ["Recharts", "Framer Motion"]], ["Files", ["SheetJS (xlsx)"]]],
-    "colours": [["#020617", "Night", "Background"], ["#38BDF8", "Sky blue", "Main colour"], ["#4F46E5", "Indigo", "Accent"], ["#E5E7EB", "Light grey", "Text"], ["#1F2937", "Slate", "Borders"]],
-    "font": "The browser's own",
-    "look": "Dark, see-through panels with a soft glow.",
-    "limits": ["The sliders on my Portfolio use Nebula's real points. The numbers they start with are examples."],
+    "dropped": [
+      ["A star map of customers", "Fading stars for forgotten people. Poetic, but a list is quicker when the phone is ringing."],
+      ["The leaderboard", "It rewarded being busy. A customer doesn't care who's on top."],
+      ["The name Nebula", "A cloud of dust in space. Sila says what the thing is for."]
+    ],
+    "skills": ["Product thinking", "Workflow design", "Access and roles", "Database rules", "AI prompts", "Writing"],
+    "tools": [["Built with", ["Next.js", "React", "TypeScript"]], ["Accounts and data", ["Supabase", "PostgreSQL"]], ["AI scores", ["Claude"]], ["Tests", ["Node.js test runner", "PGlite"]]],
+    "colours": [["#F1EDEE", "Off-white", "The page"], ["#C3C2C7", "Light grey", "Soft edges"], ["#9496A0", "Grey", "Quiet details"], ["#373F51", "Slate", "Text and main buttons"], ["#008DD5", "Blue", "Links, and half the logo"], ["#FC6471", "Coral", "The other half of the logo"], ["#16DB93", "Green", "In touch"], ["#E43F6F", "Rose", "Gone quiet"]],
+    "font": "Manrope",
+    "look": "Two people, and two hooks holding on to each other. Together they make an S.",
+    "limits": ["The people, companies and prices in the demo are made up, and it saves only in your browser.", "The AI scores in the demo were written in advance as examples. A score is an opinion, not a proven chance.", "Three days for a call and seven for \"gone quiet\" are rules of thumb, not research."],
     "credits": []
   },
   {
