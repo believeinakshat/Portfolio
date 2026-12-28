@@ -144,8 +144,8 @@ export const projects: Project[] = [
         <LogoLink src="/sila/icon.svg" href="/sila/index.html" label="Open Sila" />
         <div>
           <h3>Sila <span lang="ar" dir="rtl">صلة</span></h3>
-          <p className="quip">Don't lose a customer.</p>
-          <p>A CRM for any business. It gives each salesperson one list for the day, shows which products fit a customer and why, and tells the manager who is being forgotten. Real estate has its own version.</p>
+          <p className="quip">Call them back.</p>
+          <p>A CRM for any business. Open it in the morning and it tells you who to call and what might suit them. Managers can see which customers are still waiting. There's a real estate version too.</p>
           <p className="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Supabase</span></p>
           <p className="links">
             <a href="/sila/index.html">Open Sila</a>

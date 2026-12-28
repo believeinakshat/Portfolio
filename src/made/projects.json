@@ -30,33 +30,33 @@
   },
   {
     "id": "sila", "name": "Sila", "full": "صلة, Arabic for connection", "logo": "/sila/icon.svg", "folder": "../Sila",
-    "line": "It remembers who you forgot to call.",
+    "line": "Who were you supposed to call today?",
     "open": {"label": "Open Sila", "href": "/sila/index.html"},
     "code": "https://github.com/believeinakshat/Sila",
     "facts": [["First version", "March 2026"], ["Rebuilt", "December 2026"], ["Design language", "Claymorphism"], ["Made by", "Akshat Sharma"]],
     "idea": [
-      "It's easy to lose a customer because nobody called them back. Not on purpose. The day was busy and the name was in somebody's notebook.",
-      "So Sila keeps the list. If you sell, it tells you who to call and why. If you run the team, it shows who is being forgotten while there's still time to call."
+      "You meant to call them back. Then the day got busy, and by the time you remembered, they'd bought from someone else.",
+      "Sila keeps track so you don't have to. Open it and you'll see who to call and why. If you run the team, you'll also see who's still waiting, while there's time to do something about it."
     ],
     "steps": [
-      ["Started as a scoreboard", "The first version was called Nebula. It gave estate agents points for calls and meetings. Fun, but points don't call anyone back."],
-      ["Threw it out and asked a better question", "Not \"who worked hardest?\" but \"who is waiting for us?\" That became one list for the day, with the next thing always on top."],
-      ["Made every suggestion explain itself", "When a product fits a customer, you see what fits, what doesn't and what nobody has asked yet."],
-      ["Gave everyone their own view", "Salespeople see their own customers. Admins see the company and decide who can do what. The platform team sees totals, never a customer's name."],
-      ["Added accounts and AI scores", "Real logins, with the access rules inside the database. Claude can score each customer and say why. Both are built and tested on my laptop, but not switched on here yet."],
-      ["Opened the door to everyone", "It only spoke real estate. Now each company picks its type, and Sila changes its words and its matching to suit."]
+      ["It started as a points game", "The first version was called Nebula. Estate agents got points for calls and meetings. It was fun, but you could be winning and still forget a customer."],
+      ["Then I started again", "I dropped the points and built one list for the day. Whoever needs you most is at the top."],
+      ["Suggestions had to give a reason", "Sila doesn't just say a product suits someone. It shows what fits, what doesn't, and what you still need to ask."],
+      ["Everyone got their own view", "Salespeople see their own customers. Admins see the whole company and choose who can do what. The platform team only sees totals, never a customer's name."],
+      ["Accounts and AI scores came next", "People can have real logins, and the database itself checks what each person is allowed to see. Claude can score a customer and say why. I've built and tested both on my laptop, but they're not switched on here yet."],
+      ["It stopped being just for real estate", "Any business can lose track of a customer. So now you pick your type of business, and the words and suggestions change to match."]
     ],
     "dropped": [
-      ["A star map of customers", "Fading stars for forgotten people. Poetic, but a list is quicker when the phone is ringing."],
-      ["The leaderboard", "It rewarded being busy. A customer doesn't care who's on top."],
-      ["The name Nebula", "A cloud of dust in space. Sila says what the thing is for."]
+      ["The star map", "Every customer was a star, and the forgotten ones faded. It looked nice. It was also a slow way to find out who to call."],
+      ["The leaderboard", "It showed who was busiest. It didn't show who was still waiting for a call."],
+      ["The name Nebula", "It's a cloud in space, which tells you nothing about the app. Sila means connection, and that's what it's for."]
     ],
     "skills": ["Product thinking", "Workflow design", "Access and roles", "Database rules", "AI prompts", "Writing"],
     "tools": [["Built with", ["Next.js", "React", "TypeScript"]], ["Accounts and data", ["Supabase", "PostgreSQL"]], ["AI scores", ["Claude"]], ["Tests", ["Node.js test runner", "PGlite"]]],
     "colours": [["#F1EDEE", "Off-white", "The page"], ["#C3C2C7", "Light grey", "Soft edges"], ["#9496A0", "Grey", "Quiet details"], ["#373F51", "Slate", "Text and main buttons"], ["#008DD5", "Blue", "Links, and half the logo"], ["#FC6471", "Coral", "The other half of the logo"], ["#16DB93", "Green", "In touch"], ["#E43F6F", "Rose", "Gone quiet"]],
     "font": "Manrope",
-    "look": "Two people, and two hooks holding on to each other. Together they make an S.",
-    "limits": ["The people, companies and prices in the demo are made up, and it saves only in your browser.", "The AI scores in the demo were written in advance as examples. A score is an opinion, not a proven chance.", "Three days for a call and seven for \"gone quiet\" are rules of thumb, not research."],
+    "look": "Two hooks holding on to each other, with a dot for each person. Together they make an S.",
+    "limits": ["The people, companies and prices in the demo are made up. Anything you change stays in your browser.", "The AI scores in the demo are examples written in advance. Even a real score is only an opinion, so don't treat it as a promise.", "Sila says to call after three days, and calls a customer \"gone quiet\" after seven. Those numbers are my rule of thumb, not research."],
     "credits": []
   },
   {

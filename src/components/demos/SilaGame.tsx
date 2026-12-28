@@ -4,7 +4,7 @@ export default function SilaGame() {
   return (
     <div className="sila-game">
       <iframe src="/sila/index.html?card" title="Play Sila: call customers before they go quiet" loading="lazy" />
-      <p className="note">The customers are made up. The game speeds time up, but the rule is Sila's own: three days without contact and a call is due.</p>
+      <p className="note">These customers are made up, and the days go by fast. The rule is real though: in Sila, three days without contact means it's time to call.</p>
     </div>
   );
 }
