@@ -9,7 +9,7 @@ The idea, the steps, the colours and the tools: [how it was made](docs/how-it-wa
 ## Highlights
 
 - **Shader-rendered star and black hole** in the opening section, written in GLSL and drawn with Three.js. It is loaded separately, so the text appears first.
-- **Playable projects:** the AIRS threat game, a NasDock guessing game, a HealthWise game about lowering health risks, a Nebula scoring demo, an AxCrypt game about breaking locks, real game sales charts and a small Gola you can spin.
+- **Playable projects:** the AIRS threat game, a NasDock guessing game, a HealthWise game about lowering health risks, a Sila game about calling customers back in time, an AxCrypt game about breaking locks, real game sales charts and a small Gola you can spin.
 - **Certificates** as a moving strip of pictures. Point at one, or tap it, for a closer look.
 - **Drifting particles** behind the whole page, which stretch as you scroll and make way for the pointer. The pause button on the opening screen stops them.
 - **Light and dark themes**, keyboard access, and reduced motion for visitors who ask for it.
@@ -46,8 +46,9 @@ Vercel publishes every change to `main`.
 | `public/airs/` | A generated copy of the AIRS dashboard. Do not edit it here. |
 | `public/gola/` | A generated copy of Gola. Do not edit it here. |
 | `public/healthwise/` | A generated copy of HealthWise. Do not edit it here. |
-| `public/logos/` | Logos for Nebula, AxCrypt and Game Sales. The other projects bring their own `icon.svg`. |
+| `public/logos/` | Logos for AxCrypt and Game Sales. The other projects bring their own `icon.svg`. |
 | `public/nasdock/` | A generated copy of the NasDock page, with invented companies. Do not edit it here. |
+| `public/sila/` | A generated copy of Sila, demo only. Do not edit it here. |
 
 ## Updating Gola
 
@@ -84,3 +85,13 @@ python -m nasdock.sample ../Portfolio/public/nasdock
 ```
 
 The companies are invented and their prices are simulated, so no market data is published here.
+
+## Updating Sila
+
+Change it in the [Sila repository](https://github.com/believeinakshat/Sila), then run this from its folder:
+
+```
+npm run export -- ../Portfolio/public/sila
+```
+
+This copy is the demo. It has no accounts and saves only in the visitor's browser.

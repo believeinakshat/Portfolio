@@ -6,7 +6,7 @@ import GolaGlobe from '../demos/GolaGlobe';
 import HealthWiseGame from '../demos/HealthWiseGame';
 import NasdockGame from '../demos/NasdockGame';
 import SalesChart from '../demos/SalesChart';
-import ScoreDemo from '../demos/ScoreDemo';
+import SilaGame from '../demos/SilaGame';
 import { HowMade } from './HowMade';
 import { LogoLink } from './LogoLink';
 
@@ -138,22 +138,23 @@ export const projects: Project[] = [
     demo: <AirsGame />,
   },
   {
-    id: 'nebula', name: 'Nebula', logo: '/logos/nebula.svg',
+    id: 'sila', name: 'Sila', logo: '/sila/icon.svg',
     text: (
       <div className="project-text">
-        <LogoLink src="/logos/nebula.svg" href="https://github.com/believeinakshat/Nebula" label="View Nebula code" />
+        <LogoLink src="/sila/icon.svg" href="/sila/index.html" label="Open Sila" />
         <div>
-          <h3>Nebula</h3>
-          <p className="quip">Slide your way to top salesperson.</p>
-          <p>Sales analytics dashboard for real estate teams. It converts each agent's daily activity into a weighted score that drives the leaderboard, badges and charts.</p>
-          <p className="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Recharts</span></p>
+          <h3>Sila <span lang="ar" dir="rtl">صلة</span></h3>
+          <p className="quip">Call them back.</p>
+          <p>A CRM for any business. Open it in the morning and it tells you who to call and what might suit them. Managers can see which customers are still waiting. There's a real estate version too.</p>
+          <p className="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Supabase</span></p>
           <p className="links">
-            <a href="https://github.com/believeinakshat/Nebula" {...external}>View Nebula code</a>
-            <HowMade id="nebula" />
+            <a href="/sila/index.html">Open Sila</a>
+            <a href="https://github.com/believeinakshat/Sila" {...external}>View Sila code</a>
+            <HowMade id="sila" />
           </p>
         </div>
       </div>
     ),
-    demo: <ScoreDemo />,
+    demo: <SilaGame />,
   },
 ];

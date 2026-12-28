@@ -29,27 +29,35 @@
     "credits": []
   },
   {
-    "id": "nebula", "name": "Nebula", "logo": "/logos/nebula.svg", "folder": null,
-    "line": "Every call counts. Literally.",
-    "open": {"label": "Try the scoring", "href": "/#project-nebula"},
-    "code": "https://github.com/believeinakshat/Nebula",
-    "facts": [["Made", "March 2026"], ["Design language", "Dark glass"], ["Made by", "Akshat Sharma"]],
+    "id": "sila", "name": "Sila", "full": "صلة, Arabic for connection", "logo": "/sila/icon.svg", "folder": "../Sila",
+    "line": "Who were you supposed to call today?",
+    "open": {"label": "Open Sila", "href": "/sila/index.html"},
+    "code": "https://github.com/believeinakshat/Sila",
+    "facts": [["First version", "March 2026"], ["Rebuilt", "December 2026"], ["Design language", "Claymorphism"], ["Made by", "Akshat Sharma"]],
     "idea": [
-      "In real estate, a sale can take a long time. Everyone notices the sale. The calls and meetings behind it are easy to miss.",
-      "Nebula gives them all points, so the leaderboard can reward the work and not only the closing."
+      "You meant to call them back. Then the day got busy, and by the time you remembered, they'd bought from someone else.",
+      "Sila keeps track so you don't have to. Open it and you'll see who to call and why. If you run the team, you'll also see who's still waiting, while there's time to do something about it."
     ],
     "steps": [
-      ["Put a number on effort", "A lead is worth 1 point, a call or prospect 3, an RSVP 10, a meeting 15 and a sale 20."],
-      ["Made it a little competitive", "A leaderboard, badges and streaks, plus a conversion funnel and charts over time. All from that one score."],
-      ["Kept the spreadsheet people happy", "Results can be saved to Excel or CSV."]
+      ["It started as a points game", "The first version was called Nebula. Estate agents got points for calls and meetings. It was fun, but you could be winning and still forget a customer."],
+      ["Then I started again", "I dropped the points and built one list for the day. Whoever needs you most is at the top."],
+      ["Suggestions had to give a reason", "Sila doesn't just say a product suits someone. It shows what fits, what doesn't, and what you still need to ask."],
+      ["Everyone got their own view", "Salespeople see their own customers. Admins see the whole company and choose who can do what. The platform team only sees totals, never a customer's name."],
+      ["Accounts and AI scores came next", "People can have real logins, and the database itself checks what each person is allowed to see. Claude can score a customer and say why. I've built and tested both on my laptop, but they're not switched on here yet."],
+      ["It stopped being just for real estate", "Any business can lose track of a customer. So now you pick your type of business, and the words and suggestions change to match."],
+      ["Last, the boring but useful bits", "One tap to call. A warning before you add the same person twice. Offers that keep their history. And a screen you can hand to a customer so they can pick what they like."]
     ],
-    "dropped": [],
-    "skills": ["Real estate sales", "Data visualisation", "Dashboard design"],
-    "tools": [["Built with", ["Next.js", "React", "TypeScript", "Tailwind CSS"]], ["Charts and motion", ["Recharts", "Framer Motion"]], ["Files", ["SheetJS (xlsx)"]]],
-    "colours": [["#020617", "Night", "Background"], ["#38BDF8", "Sky blue", "Main colour"], ["#4F46E5", "Indigo", "Accent"], ["#E5E7EB", "Light grey", "Text"], ["#1F2937", "Slate", "Borders"]],
-    "font": "The browser's own",
-    "look": "Dark, see-through panels with a soft glow.",
-    "limits": ["The sliders on my Portfolio use Nebula's real points. The numbers they start with are examples."],
+    "dropped": [
+      ["The star map", "Every customer was a star, and the forgotten ones faded. It looked nice. It was also a slow way to find out who to call."],
+      ["The leaderboard", "It showed who was busiest. It didn't show who was still waiting for a call."],
+      ["The name Nebula", "It's a cloud in space, which tells you nothing about the app. Sila means connection, and that's what it's for."]
+    ],
+    "skills": ["Product thinking", "Workflow design", "Access and roles", "Database rules", "AI prompts", "Writing"],
+    "tools": [["Built with", ["Next.js", "React", "TypeScript"]], ["Accounts and data", ["Supabase", "PostgreSQL"]], ["AI scores", ["Claude"]], ["Tests", ["Node.js test runner", "PGlite"]]],
+    "colours": [["#F1EDEE", "Off-white", "The page"], ["#C3C2C7", "Light grey", "Soft edges"], ["#9496A0", "Grey", "Quiet details"], ["#373F51", "Slate", "Text and main buttons"], ["#008DD5", "Blue", "Links, and half the logo"], ["#FC6471", "Coral", "The other half of the logo"], ["#16DB93", "Green", "In touch"], ["#E43F6F", "Rose", "Gone quiet"]],
+    "font": "Manrope",
+    "look": "Two hooks holding on to each other, with a dot for each person. Together they make an S.",
+    "limits": ["The people, companies and prices in the demo are made up. Anything you change stays in your browser.", "The AI scores in the demo are examples written in advance. Even a real score is only an opinion, so don't treat it as a promise.", "Sila says to call after three days, and calls a customer \"gone quiet\" after seven. Those numbers are my rule of thumb, not research."],
     "credits": []
   },
   {
