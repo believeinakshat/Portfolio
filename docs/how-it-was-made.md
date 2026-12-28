@@ -45,7 +45,6 @@ So every skill comes with receipts, and every project has a card where you can t
 - **Built with:** React, TypeScript, Vite, Three.js
 - **Icons and font:** Phosphor Icons, Manrope
 - **Runs on:** GitHub, Vercel
-- **AI assistant:** Claude Code
 
 ## Skills it took
 

@@ -21,7 +21,7 @@
       ["Bright yellow and white light", "Lovely for a minute. Then it hurt to look at. Soft crimson and rose are kinder."]
     ],
     "skills": ["Product thinking", "Interface design", "UX review", "3D graphics", "Writing"],
-    "tools": [["Built with", ["React", "TypeScript", "Vite", "Three.js"]], ["Icons and font", ["Phosphor Icons", "Manrope"]], ["Runs on", ["GitHub", "Vercel"]], ["AI assistant", ["Claude Code"]]],
+    "tools": [["Built with", ["React", "TypeScript", "Vite", "Three.js"]], ["Icons and font", ["Phosphor Icons", "Manrope"]], ["Runs on", ["GitHub", "Vercel"]]],
     "colours": [["#2B2D42", "Navy", "Text and dark areas"], ["#8D99AE", "Grey-blue", "Soft lines and shadows"], ["#EDF2F4", "Off-white", "The page"], ["#EF233C", "Bright red", "Accent"], ["#D90429", "Deep red", "Logo and buttons"]],
     "font": "Manrope",
     "look": "\"Believe in Akshat\", packed into a square, with a small sun for the dot. Every project borrows it in its own colours.",
@@ -75,7 +75,7 @@
       ["A clue that was too good", "Time-to-live values predict attacks well, but probably only because of how the lab network was set up. The second model has to manage without them."]
     ],
     "skills": ["Machine learning", "Cybersecurity", "Fair testing", "Research writing", "Game design"],
-    "tools": [["Model", ["Python", "scikit-learn", "imbalanced-learn (SMOTE)", "Optuna", "pandas", "NumPy"]], ["Page and game", ["HTML", "CSS", "JavaScript"]], ["Tests", ["pytest"]], ["AI assistant", ["Claude Code"]]],
+    "tools": [["Model", ["Python", "scikit-learn", "imbalanced-learn (SMOTE)", "Optuna", "pandas", "NumPy"]], ["Page and game", ["HTML", "CSS", "JavaScript"]], ["Tests", ["pytest"]]],
     "colours": [["#020A18", "Page", "Background"], ["#0A9CF5", "Blue", "Safe"], ["#FF184C", "Red", "Attack, and the logo"], ["#FFCCDC", "Pink", "Headings"], ["#FFC05C", "Amber", "Missed attacks"]],
     "font": "Rajdhani and IBM Plex Sans",
     "look": "Always dark, with cut corners, like the screens in a sci-fi game.",
@@ -104,7 +104,7 @@
       ["Accounts and saved results", "Nothing is saved or sent, so there's nothing to leak."]
     ],
     "skills": ["Health research", "Plain-language writing", "UX design", "Accessibility", "Privacy by design"],
-    "tools": [["Built with", ["Next.js", "React", "TypeScript", "Tailwind CSS"]], ["Medical scores", ["FINDRISC", "Framingham 2008", "SCORED"]], ["AI assistant", ["Claude Code"]]],
+    "tools": [["Built with", ["Next.js", "React", "TypeScript", "Tailwind CSS"]], ["Medical scores", ["FINDRISC", "Framingham 2008", "SCORED"]]],
     "colours": [["#27425B", "Navy", "Text and main button"], ["#5376D7", "Blue", "Sliders and bars"], ["#A981F3", "Violet", "Chosen buttons"], ["#F390C7", "Pink", "Beads at risk"], ["#BBF1D1", "Mint", "The other beads"], ["#F3E2B9", "Sand", "Warnings"], ["#FF00FF", "Magenta", "Thin edges only"]],
     "font": "Manrope",
     "look": "Soft clay shapes that sink in when you press them. The logo is a ribbon folded into a medical cross.",
@@ -135,7 +135,7 @@
       ["The first logos", "A candle N, a sailboat and an anchor arrow. The one that stayed is an N and D with an arrow cut out, sitting on a boat. It is called NasDock, after all."]
     ],
     "skills": ["Deep learning", "Data analysis", "Fair testing", "Data visualisation", "Interface design"],
-    "tools": [["Model", ["Python", "Keras", "TensorFlow", "pandas", "NumPy"]], ["Prices", ["yfinance"]], ["Page and game", ["HTML", "CSS", "JavaScript"]], ["Tests", ["pytest"]], ["AI assistant", ["Claude Code"]]],
+    "tools": [["Model", ["Python", "Keras", "TensorFlow", "pandas", "NumPy"]], ["Prices", ["yfinance"]], ["Page and game", ["HTML", "CSS", "JavaScript"]], ["Tests", ["pytest"]]],
     "colours": [["#FF9F1C", "Orange", "Buttons and the boat"], ["#FFBF69", "Soft amber", "Notes"], ["#FFFFFF", "White", "Glass"], ["#CBF3F0", "Pale mint", "Soft areas"], ["#2EC4B6", "Teal", "Charts and outlines"]],
     "font": "Manrope",
     "look": "Clear glass that bends what's behind it. Green and red are saved for prices going up and down.",
@@ -221,7 +221,7 @@
       ["Flying through the real planets", "Going through a ball of light feels right. Going through the Moon just feels rude."]
     ],
     "skills": ["3D graphics", "Shader programming", "Working with space data", "Interaction design"],
-    "tools": [["Built with", ["Next.js", "React", "TypeScript", "Tailwind CSS"]], ["3D", ["Three.js", "React Three Fiber", "GLSL shaders"]], ["AI assistant", ["Claude Code"]]],
+    "tools": [["Built with", ["Next.js", "React", "TypeScript", "Tailwind CSS"]], ["3D", ["Three.js", "React Three Fiber", "GLSL shaders"]]],
     "colours": [["#000000", "Black", "Background"], ["#25CED1", "Aqua", "Main colour"], ["#9A2CA0", "Purple", "Second colour, and one end of the horizon"], ["#6987C9", "Blue", "In the logo"], ["#FFFFFF", "White", "Text"], ["#FFDDD2", "Peach", "The logo's letters and light"], ["#3F334D", "Plum", "Buttons and panels"], ["#006D77", "Teal", "The horizon's other end"]],
     "font": "Your device's own",
     "look": "The logo is a planet's horizon at twilight, with a few sparks lifting off. The rest is almost nothing but globe, with a few frosted glass buttons that fade away in full screen.",
